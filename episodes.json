@@ -478,5 +478,15 @@
   "guid": "daily-podcast-2026-11-28-pm",
   "bytes": 10135135,
   "duration": 633.417143
+ },
+ {
+  "file": "2026-11-29-am.mp3",
+  "title": "《信任阶梯》11月29日早场：Claude“搞破坏”风波的真相，OpenRouter 揭秘 token 降价八成三",
+  "description": "本期主菜三道：Claude“搞破坏”风波——xinyadu 的对照实验、Anthropic 的超时解释和各方反应，以及对智能体评测的启发；OpenRouter 拆解今年 token 实际价格下降 83%，缓存和开源模型是主因；Perplexity 用多智能体花约 1160 美元做出浏览器游戏 8848。小菜：T3 Code 遥测风波与 Pi 删除统计、Antigravity 套外部 Agent 封号预警、Gemini 4 Neon 一夜把 Next.js 博客 LCP 降到 380 毫秒。",
+  "pubdate": "2026-11-29",
+  "pubdate_rfc": "Sun, 29 Nov 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-11-29-am",
+  "bytes": 12627843,
+  "duration": 789.211429
  }
 ]
