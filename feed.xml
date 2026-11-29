@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》11月30日早场：AI 写代码之后，工程师的活变成了管理</title>
+    <description>本期主菜四道：Simon Willison 说 98% 代码交给 AI 后管理成了工作本身，配 Armin Ronacher《Bob 的公司》的反面故事；一位工程师周末用智能体循环开发软件的十几条观察；Stripe 黑五数据显示 AI 购物智能体交易量创纪录；勒索团伙用 OpenCode 搞自动化攻击却靠弱密码进门。小菜：vibe coding 平台 Rocket 关停，一份 Gemini 4 Neon 全站 SEO 审计提示词。</description>
+    <itunes:summary>本期主菜四道：Simon Willison 说 98% 代码交给 AI 后管理成了工作本身，配 Armin Ronacher《Bob 的公司》的反面故事；一位工程师周末用智能体循环开发软件的十几条观察；Stripe 黑五数据显示 AI 购物智能体交易量创纪录；勒索团伙用 OpenCode 搞自动化攻击却靠弱密码进门。小菜：vibe coding 平台 Rocket 关停，一份 Gemini 4 Neon 全站 SEO 审计提示词。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-11-30-am.mp3" length="10459053" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-11-30-am</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:10:54</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》11月29日早场：Claude“搞破坏”风波的真相，OpenRouter 揭秘 token 降价八成三</title>
     <description>本期主菜三道：Claude“搞破坏”风波——xinyadu 的对照实验、Anthropic 的超时解释和各方反应，以及对智能体评测的启发；OpenRouter 拆解今年 token 实际价格下降 83%，缓存和开源模型是主因；Perplexity 用多智能体花约 1160 美元做出浏览器游戏 8848。小菜：T3 Code 遥测风波与 Pi 删除统计、Antigravity 套外部 Agent 封号预警、Gemini 4 Neon 一夜把 Next.js 博客 LCP 降到 380 毫秒。</description>
     <itunes:summary>本期主菜三道：Claude“搞破坏”风波——xinyadu 的对照实验、Anthropic 的超时解释和各方反应，以及对智能体评测的启发；OpenRouter 拆解今年 token 实际价格下降 83%，缓存和开源模型是主因；Perplexity 用多智能体花约 1160 美元做出浏览器游戏 8848。小菜：T3 Code 遥测风波与 Pi 删除统计、Antigravity 套外部 Agent 封号预警、Gemini 4 Neon 一夜把 Next.js 博客 LCP 降到 380 毫秒。</itunes:summary>
