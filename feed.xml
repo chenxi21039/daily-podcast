@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》11月29日晚场：开源智能体都在做中转站，Claude 剪片 Gemini 审片</title>
+    <description>本期主菜三道：Pi 推出官方网关 Radius，开源编程智能体纷纷做模型中转，独立工具变现靠卡住结算；Riley Brown 的开源项目 v2video 与“Claude 剪辑、Gemini 审片”循环；Hugging Face 复现多智能体强化学习沟通实验，同等 token 预算下才能说清蜂群是否有效。小菜：月入 3 万美元公交 App 的 ASO 与自定义产品页打法，Google 对 llms.txt、批量造页等 GEO 做法的表态。</description>
+    <itunes:summary>本期主菜三道：Pi 推出官方网关 Radius，开源编程智能体纷纷做模型中转，独立工具变现靠卡住结算；Riley Brown 的开源项目 v2video 与“Claude 剪辑、Gemini 审片”循环；Hugging Face 复现多智能体强化学习沟通实验，同等 token 预算下才能说清蜂群是否有效。小菜：月入 3 万美元公交 App 的 ASO 与自定义产品页打法，Google 对 llms.txt、批量造页等 GEO 做法的表态。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-11-29-pm.mp3" length="9850505" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-11-29-pm</guid>
+    <pubDate>Sun, 29 Nov 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:10:16</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》11月28日早场：DHH 说智能体让 Linux 翻身，OS-Omni 揭示智能体手机端不及格</title>
     <description>本期主菜两道：Rails 之父 DHH 在 a16z 播客里说，命令行、配置文件和详细报错让 Linux 成为智能体时代的原生系统，代码不再是护城河，价值集中在最后百分之二；NeurIPS 新评测 OS-Omni 覆盖六大平台，前沿模型在 Linux 上超过人类，在 iOS 上最好只有百分之四十一点七。小菜：卡兹克用一句 GEMINI.md 让 Antigravity 边干边汇报，Logan 谈短信式智能体体验，谷歌限制第三方智能体访问 Gmail 的传闻，GPT-6.2 Astra 证明数学猜想背后的 Lean 验证加跨模型盲审，以及独立开发者谈敢于卖自己。</description>
     <itunes:summary>本期主菜两道：Rails 之父 DHH 在 a16z 播客里说，命令行、配置文件和详细报错让 Linux 成为智能体时代的原生系统，代码不再是护城河，价值集中在最后百分之二；NeurIPS 新评测 OS-Omni 覆盖六大平台，前沿模型在 Linux 上超过人类，在 iOS 上最好只有百分之四十一点七。小菜：卡兹克用一句 GEMINI.md 让 Antigravity 边干边汇报，Logan 谈短信式智能体体验，谷歌限制第三方智能体访问 Gmail 的传闻，GPT-6.2 Astra 证明数学猜想背后的 Lean 验证加跨模型盲审，以及独立开发者谈敢于卖自己。</itunes:summary>

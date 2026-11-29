@@ -488,5 +488,15 @@
   "guid": "daily-podcast-2026-11-29-am",
   "bytes": 12627843,
   "duration": 789.211429
+ },
+ {
+  "file": "2026-11-29-pm.mp3",
+  "title": "《信任阶梯》11月29日晚场：开源智能体都在做中转站，Claude 剪片 Gemini 审片",
+  "description": "本期主菜三道：Pi 推出官方网关 Radius，开源编程智能体纷纷做模型中转，独立工具变现靠卡住结算；Riley Brown 的开源项目 v2video 与“Claude 剪辑、Gemini 审片”循环；Hugging Face 复现多智能体强化学习沟通实验，同等 token 预算下才能说清蜂群是否有效。小菜：月入 3 万美元公交 App 的 ASO 与自定义产品页打法，Google 对 llms.txt、批量造页等 GEO 做法的表态。",
+  "pubdate": "2026-11-29",
+  "pubdate_rfc": "Sun, 29 Nov 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-11-29-pm",
+  "bytes": 9850505,
+  "duration": 615.627755
  }
 ]
