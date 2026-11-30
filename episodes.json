@@ -518,5 +518,15 @@
   "guid": "daily-podcast-2026-11-30-pm",
   "bytes": 9677052,
   "duration": 604.786939
+ },
+ {
+  "file": "2026-12-01-am.mp3",
+  "title": "《信任阶梯》12月1日早场：Cursor 改名 Grok Build，智能体蜂群上场",
+  "description": "本期主菜：Cursor 桌面端更名 Grok Build，IDE、云端智能体照常；谷歌 Antigravity 负责人谈 Gemini 4 三模型编排、/swarm 与 Remote Agents，Philipp Schmid 拆解智能体蜂群四大部件；GitHub 用多个互补审查智能体重建 Copilot 代码审查；Lightsage 测出编程智能体在开发者工具上 44% 失败。小菜：Codex Cloud 支持浏览器和桌面；Siri AI 回答接入新闻并附来源链接。",
+  "pubdate": "2026-12-01",
+  "pubdate_rfc": "Tue, 01 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-01-am",
+  "bytes": 10914211,
+  "duration": 682.109388
  }
 ]
