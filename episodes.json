@@ -508,5 +508,15 @@
   "guid": "daily-podcast-2026-11-30-am",
   "bytes": 10459053,
   "duration": 653.662041
+ },
+ {
+  "file": "2026-11-30-pm.mp3",
+  "title": "《信任阶梯》11月30日晚场：智能体有了自己的电脑和钱包",
+  "description": "本期主菜：TRAE 宝 2.0 支持手机派活、云端电脑关机后继续执行；OKX onchainos-skills 用 HTTP 402 让智能体按次付费调接口；Rex 终端加开源 leaf 让 Claude Code 直接操作 iOS 模拟器；苹果封禁独立开发者账号 69 天无回应，谷歌 CEO 回应 Antigravity 锁号事件，聊出海平台风险。小菜：基于开源 DeepSeek 的安全模型 MopMonk 冲进 ExploitGym 第一梯队。",
+  "pubdate": "2026-11-30",
+  "pubdate_rfc": "Mon, 30 Nov 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-11-30-pm",
+  "bytes": 9677052,
+  "duration": 604.786939
  }
 ]

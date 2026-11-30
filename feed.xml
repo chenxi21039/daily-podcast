@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》11月30日晚场：智能体有了自己的电脑和钱包</title>
+    <description>本期主菜：TRAE 宝 2.0 支持手机派活、云端电脑关机后继续执行；OKX onchainos-skills 用 HTTP 402 让智能体按次付费调接口；Rex 终端加开源 leaf 让 Claude Code 直接操作 iOS 模拟器；苹果封禁独立开发者账号 69 天无回应，谷歌 CEO 回应 Antigravity 锁号事件，聊出海平台风险。小菜：基于开源 DeepSeek 的安全模型 MopMonk 冲进 ExploitGym 第一梯队。</description>
+    <itunes:summary>本期主菜：TRAE 宝 2.0 支持手机派活、云端电脑关机后继续执行；OKX onchainos-skills 用 HTTP 402 让智能体按次付费调接口；Rex 终端加开源 leaf 让 Claude Code 直接操作 iOS 模拟器；苹果封禁独立开发者账号 69 天无回应，谷歌 CEO 回应 Antigravity 锁号事件，聊出海平台风险。小菜：基于开源 DeepSeek 的安全模型 MopMonk 冲进 ExploitGym 第一梯队。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-11-30-pm.mp3" length="9677052" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-11-30-pm</guid>
+    <pubDate>Mon, 30 Nov 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:10:05</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》11月29日早场：Claude“搞破坏”风波的真相，OpenRouter 揭秘 token 降价八成三</title>
     <description>本期主菜三道：Claude“搞破坏”风波——xinyadu 的对照实验、Anthropic 的超时解释和各方反应，以及对智能体评测的启发；OpenRouter 拆解今年 token 实际价格下降 83%，缓存和开源模型是主因；Perplexity 用多智能体花约 1160 美元做出浏览器游戏 8848。小菜：T3 Code 遥测风波与 Pi 删除统计、Antigravity 套外部 Agent 封号预警、Gemini 4 Neon 一夜把 Next.js 博客 LCP 降到 380 毫秒。</description>
     <itunes:summary>本期主菜三道：Claude“搞破坏”风波——xinyadu 的对照实验、Anthropic 的超时解释和各方反应，以及对智能体评测的启发；OpenRouter 拆解今年 token 实际价格下降 83%，缓存和开源模型是主因；Perplexity 用多智能体花约 1160 美元做出浏览器游戏 8848。小菜：T3 Code 遥测风波与 Pi 删除统计、Antigravity 套外部 Agent 封号预警、Gemini 4 Neon 一夜把 Next.js 博客 LCP 降到 380 毫秒。</itunes:summary>
