@@ -528,5 +528,15 @@
   "guid": "daily-podcast-2026-12-01-am",
   "bytes": 10914211,
   "duration": 682.109388
+ },
+ {
+  "file": "2026-12-01-pm.mp3",
+  "title": "《信任阶梯》12月1日晚场：Antigravity 放开子智能体调用，DoorDash 搜索降本 98%",
+  "description": "本期主菜：谷歌改写 Antigravity 服务条款，允许被 Claude Code 等工具当子智能体调用，违规只停 Antigravity、可申诉；华盛顿大学和 Ai2 的 s³ 论文让多智能体团队自己长出组织；DoorDash 用兼容 MCP 的搜索网关把联网搜索成本降了 98%；独立开发与出海：宝玉谈个人 Agent 机会，Marc Lou 反思没转向 Agent 优先。小菜：英伟达 OpenShell 智能体沙箱。",
+  "pubdate": "2026-12-01",
+  "pubdate_rfc": "Tue, 01 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-01-pm",
+  "bytes": 10365012,
+  "duration": 647.78449
  }
 ]
