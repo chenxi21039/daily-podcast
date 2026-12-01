@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》12月2日早场：智能体工作台成新赛道，亚马逊 Ergo 开放权重</title>
+    <description>本期主菜：T3 Code、Orca 领跑的智能体工作台（Agent Workspace）赛道五个方向；亚马逊开放权重编程模型 Ergo 登顶美国开放模型，但很费 token；OpenRouter 与 Requesty 实测：提示词开头一个时间戳让成本贵 7.8 倍，Claude 五分钟缓存吃掉 23% 编码账单；Lenny Next 50 榜单里的智能体配套工具机会。小菜：Gemini 4 Hydrogen 登陆 Antigravity。</description>
+    <itunes:summary>本期主菜：T3 Code、Orca 领跑的智能体工作台（Agent Workspace）赛道五个方向；亚马逊开放权重编程模型 Ergo 登顶美国开放模型，但很费 token；OpenRouter 与 Requesty 实测：提示词开头一个时间戳让成本贵 7.8 倍，Claude 五分钟缓存吃掉 23% 编码账单；Lenny Next 50 榜单里的智能体配套工具机会。小菜：Gemini 4 Hydrogen 登陆 Antigravity。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-02-am.mp3" length="8995778" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-02-am</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:09:22</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月1日早场：Cursor 改名 Grok Build，智能体蜂群上场</title>
     <description>本期主菜：Cursor 桌面端更名 Grok Build，IDE、云端智能体照常；谷歌 Antigravity 负责人谈 Gemini 4 三模型编排、/swarm 与 Remote Agents，Philipp Schmid 拆解智能体蜂群四大部件；GitHub 用多个互补审查智能体重建 Copilot 代码审查；Lightsage 测出编程智能体在开发者工具上 44% 失败。小菜：Codex Cloud 支持浏览器和桌面；Siri AI 回答接入新闻并附来源链接。</description>
     <itunes:summary>本期主菜：Cursor 桌面端更名 Grok Build，IDE、云端智能体照常；谷歌 Antigravity 负责人谈 Gemini 4 三模型编排、/swarm 与 Remote Agents，Philipp Schmid 拆解智能体蜂群四大部件；GitHub 用多个互补审查智能体重建 Copilot 代码审查；Lightsage 测出编程智能体在开发者工具上 44% 失败。小菜：Codex Cloud 支持浏览器和桌面；Siri AI 回答接入新闻并附来源链接。</itunes:summary>
