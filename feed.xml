@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》12月3日早场：宝玉不再用 AI 审代码，智能体记忆陷阱</title>
+    <description>宝玉把代码审查拆成设计审查和真跑验收；普林斯顿与 Anthropic 论文揭示智能体记忆会把无害偏好放大成危险操作，Perplexity 拦截自主 AI 攻击者；Claude Managed Agents 登陆 Bedrock；Devin 有了 GPU 和独立游戏开发额度；小菜：用编程智能体提交目录站做 SEO。</description>
+    <itunes:summary>宝玉把代码审查拆成设计审查和真跑验收；普林斯顿与 Anthropic 论文揭示智能体记忆会把无害偏好放大成危险操作，Perplexity 拦截自主 AI 攻击者；Claude Managed Agents 登陆 Bedrock；Devin 有了 GPU 和独立游戏开发额度；小菜：用编程智能体提交目录站做 SEO。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-03-am.mp3" length="9818740" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-03-am</guid>
+    <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:10:14</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月2日早场：智能体工作台成新赛道，亚马逊 Ergo 开放权重</title>
     <description>本期主菜：T3 Code、Orca 领跑的智能体工作台（Agent Workspace）赛道五个方向；亚马逊开放权重编程模型 Ergo 登顶美国开放模型，但很费 token；OpenRouter 与 Requesty 实测：提示词开头一个时间戳让成本贵 7.8 倍，Claude 五分钟缓存吃掉 23% 编码账单；Lenny Next 50 榜单里的智能体配套工具机会。小菜：Gemini 4 Hydrogen 登陆 Antigravity。</description>
     <itunes:summary>本期主菜：T3 Code、Orca 领跑的智能体工作台（Agent Workspace）赛道五个方向；亚马逊开放权重编程模型 Ergo 登顶美国开放模型，但很费 token；OpenRouter 与 Requesty 实测：提示词开头一个时间戳让成本贵 7.8 倍，Claude 五分钟缓存吃掉 23% 编码账单；Lenny Next 50 榜单里的智能体配套工具机会。小菜：Gemini 4 Hydrogen 登陆 Antigravity。</itunes:summary>

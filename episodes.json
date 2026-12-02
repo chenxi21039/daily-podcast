@@ -558,5 +558,15 @@
   "guid": "daily-podcast-2026-12-02-pm",
   "bytes": 9664095,
   "duration": 603.977143
+ },
+ {
+  "file": "2026-12-03-am.mp3",
+  "title": "《信任阶梯》12月3日早场：宝玉不再用 AI 审代码，智能体记忆陷阱",
+  "description": "宝玉把代码审查拆成设计审查和真跑验收；普林斯顿与 Anthropic 论文揭示智能体记忆会把无害偏好放大成危险操作，Perplexity 拦截自主 AI 攻击者；Claude Managed Agents 登陆 Bedrock；Devin 有了 GPU 和独立游戏开发额度；小菜：用编程智能体提交目录站做 SEO。",
+  "pubdate": "2026-12-03",
+  "pubdate_rfc": "Thu, 03 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-03-am",
+  "bytes": 9818740,
+  "duration": 613.642449
  }
 ]
