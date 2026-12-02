@@ -548,5 +548,15 @@
   "guid": "daily-podcast-2026-12-02-am",
   "bytes": 8995778,
   "duration": 562.207347
+ },
+ {
+  "file": "2026-12-02-pm.mp3",
+  "title": "《信任阶梯》12月2日晚场：雄心才是智能体的瓶颈，RAG 与 CAG 实测",
+  "description": "本期主菜：Addy Osmani 长文《你的雄心才是智能体的瓶颈》，估期除以三十、十倍经过验证的产出；Claude Code 一句话调度子智能体的动态工作流，Ai2 开源 40 亿参数深度研究智能体 DR Tulu 2；OpenRouter 实测 RAG 与 CAG 的准确率和成本；把海外爆款 Cube Land 魔改成微信小游戏的广告变现思路。小菜：智谱 GLM 5.4 循环 Transformer 上线 OpenRouter。",
+  "pubdate": "2026-12-02",
+  "pubdate_rfc": "Wed, 02 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-02-pm",
+  "bytes": 9664095,
+  "duration": 603.977143
  }
 ]

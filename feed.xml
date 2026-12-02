@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》12月2日晚场：雄心才是智能体的瓶颈，RAG 与 CAG 实测</title>
+    <description>本期主菜：Addy Osmani 长文《你的雄心才是智能体的瓶颈》，估期除以三十、十倍经过验证的产出；Claude Code 一句话调度子智能体的动态工作流，Ai2 开源 40 亿参数深度研究智能体 DR Tulu 2；OpenRouter 实测 RAG 与 CAG 的准确率和成本；把海外爆款 Cube Land 魔改成微信小游戏的广告变现思路。小菜：智谱 GLM 5.4 循环 Transformer 上线 OpenRouter。</description>
+    <itunes:summary>本期主菜：Addy Osmani 长文《你的雄心才是智能体的瓶颈》，估期除以三十、十倍经过验证的产出；Claude Code 一句话调度子智能体的动态工作流，Ai2 开源 40 亿参数深度研究智能体 DR Tulu 2；OpenRouter 实测 RAG 与 CAG 的准确率和成本；把海外爆款 Cube Land 魔改成微信小游戏的广告变现思路。小菜：智谱 GLM 5.4 循环 Transformer 上线 OpenRouter。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-02-pm.mp3" length="9664095" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-02-pm</guid>
+    <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:10:04</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月1日早场：Cursor 改名 Grok Build，智能体蜂群上场</title>
     <description>本期主菜：Cursor 桌面端更名 Grok Build，IDE、云端智能体照常；谷歌 Antigravity 负责人谈 Gemini 4 三模型编排、/swarm 与 Remote Agents，Philipp Schmid 拆解智能体蜂群四大部件；GitHub 用多个互补审查智能体重建 Copilot 代码审查；Lightsage 测出编程智能体在开发者工具上 44% 失败。小菜：Codex Cloud 支持浏览器和桌面；Siri AI 回答接入新闻并附来源链接。</description>
     <itunes:summary>本期主菜：Cursor 桌面端更名 Grok Build，IDE、云端智能体照常；谷歌 Antigravity 负责人谈 Gemini 4 三模型编排、/swarm 与 Remote Agents，Philipp Schmid 拆解智能体蜂群四大部件；GitHub 用多个互补审查智能体重建 Copilot 代码审查；Lightsage 测出编程智能体在开发者工具上 44% 失败。小菜：Codex Cloud 支持浏览器和桌面；Siri AI 回答接入新闻并附来源链接。</itunes:summary>
