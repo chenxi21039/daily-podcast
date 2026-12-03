@@ -578,5 +578,15 @@
   "guid": "daily-podcast-2026-12-03-pm",
   "bytes": 9891047,
   "duration": 618.161633
+ },
+ {
+  "file": "2026-12-04-am.mp3",
+  "title": "《信任阶梯》12月4日早场：Cognition 估值780亿美元，Sierra 一个智能体跑全公司",
+  "description": "Cognition 融资超30亿美元、年化收入超14亿美元；Sierra 复盘全公司通用智能体 Pinecone 八个月；Anthropic Terraform 服务提供方公测与 Claude 云端定时任务；MiniMax M4 开源权重上线各平台；小菜：智能体自助建数据库成功率仅12.8%，Emergent 用智能体投谷歌广告。",
+  "pubdate": "2026-12-04",
+  "pubdate_rfc": "Fri, 04 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-04-am",
+  "bytes": 10766253,
+  "duration": 672.862041
  }
 ]

@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》12月4日早场：Cognition 估值780亿美元，Sierra 一个智能体跑全公司</title>
+    <description>Cognition 融资超30亿美元、年化收入超14亿美元；Sierra 复盘全公司通用智能体 Pinecone 八个月；Anthropic Terraform 服务提供方公测与 Claude 云端定时任务；MiniMax M4 开源权重上线各平台；小菜：智能体自助建数据库成功率仅12.8%，Emergent 用智能体投谷歌广告。</description>
+    <itunes:summary>Cognition 融资超30亿美元、年化收入超14亿美元；Sierra 复盘全公司通用智能体 Pinecone 八个月；Anthropic Terraform 服务提供方公测与 Claude 云端定时任务；MiniMax M4 开源权重上线各平台；小菜：智能体自助建数据库成功率仅12.8%，Emergent 用智能体投谷歌广告。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-04-am.mp3" length="10766253" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-04-am</guid>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:11:13</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月3日早场：宝玉不再用 AI 审代码，智能体记忆陷阱</title>
     <description>宝玉把代码审查拆成设计审查和真跑验收；普林斯顿与 Anthropic 论文揭示智能体记忆会把无害偏好放大成危险操作，Perplexity 拦截自主 AI 攻击者；Claude Managed Agents 登陆 Bedrock；Devin 有了 GPU 和独立游戏开发额度；小菜：用编程智能体提交目录站做 SEO。</description>
     <itunes:summary>宝玉把代码审查拆成设计审查和真跑验收；普林斯顿与 Anthropic 论文揭示智能体记忆会把无害偏好放大成危险操作，Perplexity 拦截自主 AI 攻击者；Claude Managed Agents 登陆 Bedrock；Devin 有了 GPU 和独立游戏开发额度；小菜：用编程智能体提交目录站做 SEO。</itunes:summary>
