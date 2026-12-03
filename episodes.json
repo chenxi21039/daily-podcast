@@ -568,5 +568,15 @@
   "guid": "daily-podcast-2026-12-03-am",
   "bytes": 9818740,
   "duration": 613.642449
+ },
+ {
+  "file": "2026-12-03-pm.mp3",
+  "title": "《信任阶梯》12月3日晚场：微信严打 GUI 智能体外挂，Claude 进企业机房",
+  "description": "微信把模拟按键和自动化脚本列入外挂打击，Browser Use 发 Instagram 也会封号；Claude 可经 AWS AI Factories 本地部署，Devin 进入 AWS Transform；Claude Code 2.1.335 终端注册远程 MCP、技能先跑命令；Ai2 开源 MolmoWeb 2；八家公司后量子密码联合声明；小菜：11 个开源 GEO/SEO 智能体技能。",
+  "pubdate": "2026-12-03",
+  "pubdate_rfc": "Thu, 03 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-03-pm",
+  "bytes": 9891047,
+  "duration": 618.161633
  }
 ]
