@@ -588,5 +588,15 @@
   "guid": "daily-podcast-2026-12-04-am",
   "bytes": 10766253,
   "duration": 672.862041
+ },
+ {
+  "file": "2026-12-04-pm.mp3",
+  "title": "《信任阶梯》12月4日晚场：Qwen4 本地跑编程智能体，调度框架比模型更关键",
+  "description": "千问开源 Qwen4-35B-A3B，可用 Ollama 接入 Claude Code 本地跑；MiniMax M4 烧额度与 Codex 推理异变说明调度框架同样关键，小红书自研框架 Leto；Grok Bot 1.0 团队访谈与 Gemini API 会话中途系统指令；levelsio 谈个人 AI 冲击 SaaS；小菜：错误转化信号害了谷歌投放，GEO 实体自查。",
+  "pubdate": "2026-12-04",
+  "pubdate_rfc": "Fri, 04 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-04-pm",
+  "bytes": 10234191,
+  "duration": 639.608163
  }
 ]
