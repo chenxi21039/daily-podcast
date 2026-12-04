@@ -598,5 +598,15 @@
   "guid": "daily-podcast-2026-12-04-pm",
   "bytes": 10234191,
   "duration": 639.608163
+ },
+ {
+  "file": "2026-12-05-am.mp3",
+  "title": "《信任阶梯》12月5日早场：Claude Code 桌面版大更新，智能体按需加载工具，Antigravity 自动调 Core Web Vitals",
+  "description": "Claude Code 桌面版上线 CLAUDE.md 起草、/goal 卡片、中途纠偏子智能体等，2.1.337 一步装插件；Advent of Claude 工具搜索让 MCP 定义开销降 85% 以上；Antigravity 推出 Chrome DevTools for agents，智能体反复调优直到 Core Web Vitals 通过；Cognition 推出 Devin 安全机器人；独立开发：yetone/magpie 本地多模型网关与云账单防爆三层隔离。",
+  "pubdate": "2026-12-05",
+  "pubdate_rfc": "Sat, 05 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-05-am",
+  "bytes": 10206606,
+  "duration": 637.884082
  }
 ]

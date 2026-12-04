@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》12月5日早场：Claude Code 桌面版大更新，智能体按需加载工具，Antigravity 自动调 Core Web Vitals</title>
+    <description>Claude Code 桌面版上线 CLAUDE.md 起草、/goal 卡片、中途纠偏子智能体等，2.1.337 一步装插件；Advent of Claude 工具搜索让 MCP 定义开销降 85% 以上；Antigravity 推出 Chrome DevTools for agents，智能体反复调优直到 Core Web Vitals 通过；Cognition 推出 Devin 安全机器人；独立开发：yetone/magpie 本地多模型网关与云账单防爆三层隔离。</description>
+    <itunes:summary>Claude Code 桌面版上线 CLAUDE.md 起草、/goal 卡片、中途纠偏子智能体等，2.1.337 一步装插件；Advent of Claude 工具搜索让 MCP 定义开销降 85% 以上；Antigravity 推出 Chrome DevTools for agents，智能体反复调优直到 Core Web Vitals 通过；Cognition 推出 Devin 安全机器人；独立开发：yetone/magpie 本地多模型网关与云账单防爆三层隔离。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-05-am.mp3" length="10206606" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-05-am</guid>
+    <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:10:38</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月4日早场：Cognition 估值780亿美元，Sierra 一个智能体跑全公司</title>
     <description>Cognition 融资超30亿美元、年化收入超14亿美元；Sierra 复盘全公司通用智能体 Pinecone 八个月；Anthropic Terraform 服务提供方公测与 Claude 云端定时任务；MiniMax M4 开源权重上线各平台；小菜：智能体自助建数据库成功率仅12.8%，Emergent 用智能体投谷歌广告。</description>
     <itunes:summary>Cognition 融资超30亿美元、年化收入超14亿美元；Sierra 复盘全公司通用智能体 Pinecone 八个月；Anthropic Terraform 服务提供方公测与 Claude 云端定时任务；MiniMax M4 开源权重上线各平台；小菜：智能体自助建数据库成功率仅12.8%，Emergent 用智能体投谷歌广告。</itunes:summary>
