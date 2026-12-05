@@ -618,5 +618,15 @@
   "guid": "daily-podcast-2026-12-05-pm",
   "bytes": 8668516,
   "duration": 541.753469
+ },
+ {
+  "file": "2026-12-06-am.mp3",
+  "title": "《信任阶梯》12月6日早场：Anthropic 的 AI 原生开发闭环，智能体变插件平台，Claude Code 做出的 6 万美元 MRR",
+  "description": "Anthropic《AI 原生 SDLC 实践手册》把开发流程改成靠文档交接、钩子强制验证的闭环；Claude Code mod 插件、Spotify portal-ai-plugins 与开源安全审计工具 cybedefend，智能体正在变成插件平台；EZindie 周刊里的 Kleo、Recus、Budget Bestie 收入案例；Anthropic 与 OpenAI 密码学联合声明；AI SEO 多智能体别忘了验证环。",
+  "pubdate": "2026-12-06",
+  "pubdate_rfc": "Sun, 06 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-06-am",
+  "bytes": 10429796,
+  "duration": 651.833469
  }
 ]
