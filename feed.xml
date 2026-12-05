@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》12月5日晚场：Copilot Fusion 靠多模型编排登顶，Devin 一键搬家，跨境独立站卖铲子清单</title>
+    <description>微软 Copilot Fusion 混用多家模型登顶编码智能体指数，智能体蜂群缺验证者反而不灵；Devin 推出 /cloud-setup 一键迁移本地智能体配置，Claude Code prompt hook 用小模型守门；OpenRouter 免费隐身小模型 tinsel-alpha；跨境独立站六个卖铲子机会（SEO/AEO）；14 岁少年用 3060 Ti 从零训练 GPT。</description>
+    <itunes:summary>微软 Copilot Fusion 混用多家模型登顶编码智能体指数，智能体蜂群缺验证者反而不灵；Devin 推出 /cloud-setup 一键迁移本地智能体配置，Claude Code prompt hook 用小模型守门；OpenRouter 免费隐身小模型 tinsel-alpha；跨境独立站六个卖铲子机会（SEO/AEO）；14 岁少年用 3060 Ti 从零训练 GPT。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-05-pm.mp3" length="8668516" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-05-pm</guid>
+    <pubDate>Sat, 05 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:09:02</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月4日早场：Cognition 估值780亿美元，Sierra 一个智能体跑全公司</title>
     <description>Cognition 融资超30亿美元、年化收入超14亿美元；Sierra 复盘全公司通用智能体 Pinecone 八个月；Anthropic Terraform 服务提供方公测与 Claude 云端定时任务；MiniMax M4 开源权重上线各平台；小菜：智能体自助建数据库成功率仅12.8%，Emergent 用智能体投谷歌广告。</description>
     <itunes:summary>Cognition 融资超30亿美元、年化收入超14亿美元；Sierra 复盘全公司通用智能体 Pinecone 八个月；Anthropic Terraform 服务提供方公测与 Claude 云端定时任务；MiniMax M4 开源权重上线各平台；小菜：智能体自助建数据库成功率仅12.8%，Emergent 用智能体投谷歌广告。</itunes:summary>

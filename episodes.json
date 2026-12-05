@@ -608,5 +608,15 @@
   "guid": "daily-podcast-2026-12-05-am",
   "bytes": 10206606,
   "duration": 637.884082
+ },
+ {
+  "file": "2026-12-05-pm.mp3",
+  "title": "《信任阶梯》12月5日晚场：Copilot Fusion 靠多模型编排登顶，Devin 一键搬家，跨境独立站卖铲子清单",
+  "description": "微软 Copilot Fusion 混用多家模型登顶编码智能体指数，智能体蜂群缺验证者反而不灵；Devin 推出 /cloud-setup 一键迁移本地智能体配置，Claude Code prompt hook 用小模型守门；OpenRouter 免费隐身小模型 tinsel-alpha；跨境独立站六个卖铲子机会（SEO/AEO）；14 岁少年用 3060 Ti 从零训练 GPT。",
+  "pubdate": "2026-12-05",
+  "pubdate_rfc": "Sat, 05 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-05-pm",
+  "bytes": 8668516,
+  "duration": 541.753469
  }
 ]
