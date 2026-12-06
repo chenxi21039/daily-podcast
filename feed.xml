@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》12月7日早场：吴恩达开源 OpenWorker，智能体记忆的苦涩教训，一人内容工厂</title>
+    <description>吴恩达名下开源 OpenWorker 桌面应用与 Harness SDK，把权限和审批放在前面；Hatchery 文章《智能体记忆的苦涩教训》：让智能体直接检索原始事件日志，在多个记忆基准上追平或超过专门记忆系统；Chollet 说智能体把每个决策变成实验，Altman 让 dot 帮用户省钱；Claire Vo、canghe、Greg Isenberg 的一人内容与求职流水线；简中区 X 长文被低估，30 天仅 925 篇。</description>
+    <itunes:summary>吴恩达名下开源 OpenWorker 桌面应用与 Harness SDK，把权限和审批放在前面；Hatchery 文章《智能体记忆的苦涩教训》：让智能体直接检索原始事件日志，在多个记忆基准上追平或超过专门记忆系统；Chollet 说智能体把每个决策变成实验，Altman 让 dot 帮用户省钱；Claire Vo、canghe、Greg Isenberg 的一人内容与求职流水线；简中区 X 长文被低估，30 天仅 925 篇。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-07-am.mp3" length="9574652" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-07-am</guid>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:09:58</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月6日早场：Anthropic 的 AI 原生开发闭环，智能体变插件平台，Claude Code 做出的 6 万美元 MRR</title>
     <description>Anthropic《AI 原生 SDLC 实践手册》把开发流程改成靠文档交接、钩子强制验证的闭环；Claude Code mod 插件、Spotify portal-ai-plugins 与开源安全审计工具 cybedefend，智能体正在变成插件平台；EZindie 周刊里的 Kleo、Recus、Budget Bestie 收入案例；Anthropic 与 OpenAI 密码学联合声明；AI SEO 多智能体别忘了验证环。</description>
     <itunes:summary>Anthropic《AI 原生 SDLC 实践手册》把开发流程改成靠文档交接、钩子强制验证的闭环；Claude Code mod 插件、Spotify portal-ai-plugins 与开源安全审计工具 cybedefend，智能体正在变成插件平台；EZindie 周刊里的 Kleo、Recus、Budget Bestie 收入案例；Anthropic 与 OpenAI 密码学联合声明；AI SEO 多智能体别忘了验证环。</itunes:summary>

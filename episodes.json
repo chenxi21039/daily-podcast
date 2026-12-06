@@ -638,5 +638,15 @@
   "guid": "daily-podcast-2026-12-06-pm",
   "bytes": 7642426,
   "duration": 477.622857
+ },
+ {
+  "file": "2026-12-07-am.mp3",
+  "title": "《信任阶梯》12月7日早场：吴恩达开源 OpenWorker，智能体记忆的苦涩教训，一人内容工厂",
+  "description": "吴恩达名下开源 OpenWorker 桌面应用与 Harness SDK，把权限和审批放在前面；Hatchery 文章《智能体记忆的苦涩教训》：让智能体直接检索原始事件日志，在多个记忆基准上追平或超过专门记忆系统；Chollet 说智能体把每个决策变成实验，Altman 让 dot 帮用户省钱；Claire Vo、canghe、Greg Isenberg 的一人内容与求职流水线；简中区 X 长文被低估，30 天仅 925 篇。",
+  "pubdate": "2026-12-07",
+  "pubdate_rfc": "Mon, 07 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-07-am",
+  "bytes": 9574652,
+  "duration": 598.386939
  }
 ]
