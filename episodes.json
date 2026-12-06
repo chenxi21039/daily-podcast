@@ -628,5 +628,15 @@
   "guid": "daily-podcast-2026-12-06-am",
   "bytes": 10429796,
   "duration": 651.833469
+ },
+ {
+  "file": "2026-12-06-pm.mp3",
+  "title": "《信任阶梯》12月6日晚场：自我维持智能体来了？Gemini 6.4 万行重写成 6 千行，智能体开始碰钱",
+  "description": "微软 AI 负责人 Mustafa Suleyman 预判明年出现能自己赚钱、买算力的自我维持智能体；谷歌 Gemini iOS 聊天控制器从 6.4 万行重写到 6 千行，Theo 说交付者靠好代码而非复杂记忆系统；Datawhale《从零开始构建智能体》8.8 万星；独立开发小工具 AgentCenter 与「小福童话」；出海：连连数字智能体商务卡 XCard，AI 播客 SaaS Podhoc 的 MRR 增长。",
+  "pubdate": "2026-12-06",
+  "pubdate_rfc": "Sun, 06 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-06-pm",
+  "bytes": 7642426,
+  "duration": 477.622857
  }
 ]

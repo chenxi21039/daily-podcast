@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》12月6日晚场：自我维持智能体来了？Gemini 6.4 万行重写成 6 千行，智能体开始碰钱</title>
+    <description>微软 AI 负责人 Mustafa Suleyman 预判明年出现能自己赚钱、买算力的自我维持智能体；谷歌 Gemini iOS 聊天控制器从 6.4 万行重写到 6 千行，Theo 说交付者靠好代码而非复杂记忆系统；Datawhale《从零开始构建智能体》8.8 万星；独立开发小工具 AgentCenter 与「小福童话」；出海：连连数字智能体商务卡 XCard，AI 播客 SaaS Podhoc 的 MRR 增长。</description>
+    <itunes:summary>微软 AI 负责人 Mustafa Suleyman 预判明年出现能自己赚钱、买算力的自我维持智能体；谷歌 Gemini iOS 聊天控制器从 6.4 万行重写到 6 千行，Theo 说交付者靠好代码而非复杂记忆系统；Datawhale《从零开始构建智能体》8.8 万星；独立开发小工具 AgentCenter 与「小福童话」；出海：连连数字智能体商务卡 XCard，AI 播客 SaaS Podhoc 的 MRR 增长。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-06-pm.mp3" length="7642426" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-06-pm</guid>
+    <pubDate>Sun, 06 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:07:58</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月5日早场：Claude Code 桌面版大更新，智能体按需加载工具，Antigravity 自动调 Core Web Vitals</title>
     <description>Claude Code 桌面版上线 CLAUDE.md 起草、/goal 卡片、中途纠偏子智能体等，2.1.337 一步装插件；Advent of Claude 工具搜索让 MCP 定义开销降 85% 以上；Antigravity 推出 Chrome DevTools for agents，智能体反复调优直到 Core Web Vitals 通过；Cognition 推出 Devin 安全机器人；独立开发：yetone/magpie 本地多模型网关与云账单防爆三层隔离。</description>
     <itunes:summary>Claude Code 桌面版上线 CLAUDE.md 起草、/goal 卡片、中途纠偏子智能体等，2.1.337 一步装插件；Advent of Claude 工具搜索让 MCP 定义开销降 85% 以上；Antigravity 推出 Chrome DevTools for agents，智能体反复调优直到 Core Web Vitals 通过；Cognition 推出 Devin 安全机器人；独立开发：yetone/magpie 本地多模型网关与云账单防爆三层隔离。</itunes:summary>
