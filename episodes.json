@@ -658,5 +658,15 @@
   "guid": "daily-podcast-2026-12-07-pm",
   "bytes": 7638665,
   "duration": 477.387755
+ },
+ {
+  "file": "2026-12-08-am.mp3",
+  "title": "《信任阶梯》12月8日早场：别再喊软件工厂，七类技术让智能体更可靠；Claude Code 顾问模式；Perplexity 让智能体接管安全运维",
+  "description": "Lauren Tan 给出替代软件工厂空话的七类具体技术，把智能体判断交给类型、测试和 CI；Claude Code 推出 advisor 顾问模式，快模型配强模型、关键时刻才出手；Perplexity 公开用智能体做几乎全部安全运维；Anthropic 前线工程师的企业智能体五阶段 13 步；宝玉谈 AI 时代设计模式为何可能有害；快讯：Codex Capture 插件、Replit 与 Google Ads 直播。",
+  "pubdate": "2026-12-08",
+  "pubdate_rfc": "Tue, 08 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-08-am",
+  "bytes": 8939354,
+  "duration": 558.680816
  }
 ]
