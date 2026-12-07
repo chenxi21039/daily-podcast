@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》12月7日晚场：微软 Freehand 一个 bash 胜过官方工具，DeepSeek 与 Claude 的真实账单，苹果想把智能体塞进 App Store</title>
+    <description>微软开源极简智能体框架 Freehand：两百词提示、一个 bash 工具、模型自管上下文，在 11 个设置里都超过 Codex、Claude Code、Gemini CLI；OpenRouter 用真实 Claude Code 会话对比 DeepSeek 与 Claude 的成本和能力；ETH Zurich 研究称自动生成的 AGENTS.md 反而拉低解决率；古尔曼称苹果探讨让智能体随 App 一起安装；Addy Osmani 提醒形成自己的观点。</description>
+    <itunes:summary>微软开源极简智能体框架 Freehand：两百词提示、一个 bash 工具、模型自管上下文，在 11 个设置里都超过 Codex、Claude Code、Gemini CLI；OpenRouter 用真实 Claude Code 会话对比 DeepSeek 与 Claude 的成本和能力；ETH Zurich 研究称自动生成的 AGENTS.md 反而拉低解决率；古尔曼称苹果探讨让智能体随 App 一起安装；Addy Osmani 提醒形成自己的观点。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-07-pm.mp3" length="7638665" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-07-pm</guid>
+    <pubDate>Mon, 07 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:07:57</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月6日早场：Anthropic 的 AI 原生开发闭环，智能体变插件平台，Claude Code 做出的 6 万美元 MRR</title>
     <description>Anthropic《AI 原生 SDLC 实践手册》把开发流程改成靠文档交接、钩子强制验证的闭环；Claude Code mod 插件、Spotify portal-ai-plugins 与开源安全审计工具 cybedefend，智能体正在变成插件平台；EZindie 周刊里的 Kleo、Recus、Budget Bestie 收入案例；Anthropic 与 OpenAI 密码学联合声明；AI SEO 多智能体别忘了验证环。</description>
     <itunes:summary>Anthropic《AI 原生 SDLC 实践手册》把开发流程改成靠文档交接、钩子强制验证的闭环；Claude Code mod 插件、Spotify portal-ai-plugins 与开源安全审计工具 cybedefend，智能体正在变成插件平台；EZindie 周刊里的 Kleo、Recus、Budget Bestie 收入案例；Anthropic 与 OpenAI 密码学联合声明；AI SEO 多智能体别忘了验证环。</itunes:summary>

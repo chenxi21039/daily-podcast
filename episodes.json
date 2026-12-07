@@ -648,5 +648,15 @@
   "guid": "daily-podcast-2026-12-07-am",
   "bytes": 9574652,
   "duration": 598.386939
+ },
+ {
+  "file": "2026-12-07-pm.mp3",
+  "title": "《信任阶梯》12月7日晚场：微软 Freehand 一个 bash 胜过官方工具，DeepSeek 与 Claude 的真实账单，苹果想把智能体塞进 App Store",
+  "description": "微软开源极简智能体框架 Freehand：两百词提示、一个 bash 工具、模型自管上下文，在 11 个设置里都超过 Codex、Claude Code、Gemini CLI；OpenRouter 用真实 Claude Code 会话对比 DeepSeek 与 Claude 的成本和能力；ETH Zurich 研究称自动生成的 AGENTS.md 反而拉低解决率；古尔曼称苹果探讨让智能体随 App 一起安装；Addy Osmani 提醒形成自己的观点。",
+  "pubdate": "2026-12-07",
+  "pubdate_rfc": "Mon, 07 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-07-pm",
+  "bytes": 7638665,
+  "duration": 477.387755
  }
 ]
