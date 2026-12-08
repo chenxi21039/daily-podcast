@@ -668,5 +668,15 @@
   "guid": "daily-podcast-2026-12-08-am",
   "bytes": 8939354,
   "duration": 558.680816
+ },
+ {
+  "file": "2026-12-08-pm.mp3",
+  "title": "《信任阶梯》12月8日晚场：首个编码智能体随机对照试验泼冷水；Addy Osmani 谈智能体时代的好写作；Claude 批量做 Ins 短视频与抖音选品工作台",
+  "description": "Anthropic 随机对照试验：400 名社科学者用上 Claude Code，项目多了 14%、付费转化翻倍，但六个月论文数量和质量没变，瓶颈在数据和写作；Addy Osmani 长文：好文章要有用、清晰、属于你，能复制到别人文章里的段落都是水分；出海实操：用 Trial Reels 加程序化 UI 动效视频两周 310 万播放，用 Claude Code 做抖音选品加 1688 与海外比价工作台；快讯：Alpöge 称借助 Claude 证明 abc 猜想，T3 Code 中 Antigravity 超过 Codex。",
+  "pubdate": "2026-12-08",
+  "pubdate_rfc": "Tue, 08 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-08-pm",
+  "bytes": 10015598,
+  "duration": 625.946122
  }
 ]
