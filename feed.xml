@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》12月10日早场：Ultra 订阅进驻 OpenCode 等编程智能体；Claude 异步工具与风险检测；用政治经济学治理智能体</title>
+    <description>Google AI Ultra 订阅可在 OpenCode、OpenClaw 等 7 款编程智能体中直接用 Gemini 4（门槛、额度与数据条款）；Anthropic 推出异步工具和自托管 Managed Agents 风险检测；Anthropic 研究多智能体的五类集体失败；Cloudflare 开源把编排写进代码的安全审计技能；附 AI 视频工作流与 X 新算法要点。</description>
+    <itunes:summary>Google AI Ultra 订阅可在 OpenCode、OpenClaw 等 7 款编程智能体中直接用 Gemini 4（门槛、额度与数据条款）；Anthropic 推出异步工具和自托管 Managed Agents 风险检测；Anthropic 研究多智能体的五类集体失败；Cloudflare 开源把编排写进代码的安全审计技能；附 AI 视频工作流与 X 新算法要点。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-10-am.mp3" length="9206430" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-10-am</guid>
+    <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:09:35</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月9日早场：给智能体框架松绑；Anthropic 的 PR 每 45 天翻倍后怎么审；智能体有了邮箱和工牌</title>
     <description>Anthropic 博客：验证仪式、逐步评审、强制分工等框架反模式让成本上涨 23%–89% 却不提分，Claude Code 删掉八成系统提示词无损；PR 每 45 天翻倍后，用历史事故做评测集、Claude Approvals 分级决定要几个人审；ChatGPT dot 有了自己的邮箱，Claude 推出智能体身份标准 WAG；OpenRouter 年度报告：智能体 token 是人类 8.3 倍、开放权重占 78%；安全提醒：窃密木马盯上 .claude/.codex 文件夹；抖音做 AI 自媒体七条经验。</description>
     <itunes:summary>Anthropic 博客：验证仪式、逐步评审、强制分工等框架反模式让成本上涨 23%–89% 却不提分，Claude Code 删掉八成系统提示词无损；PR 每 45 天翻倍后，用历史事故做评测集、Claude Approvals 分级决定要几个人审；ChatGPT dot 有了自己的邮箱，Claude 推出智能体身份标准 WAG；OpenRouter 年度报告：智能体 token 是人类 8.3 倍、开放权重占 78%；安全提醒：窃密木马盯上 .claude/.codex 文件夹；抖音做 AI 自媒体七条经验。</itunes:summary>

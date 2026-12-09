@@ -698,5 +698,15 @@
   "guid": "daily-podcast-2026-12-09-pm",
   "bytes": 10903344,
   "duration": 681.430204
+ },
+ {
+  "file": "2026-12-10-am.mp3",
+  "title": "《信任阶梯》12月10日早场：Ultra 订阅进驻 OpenCode 等编程智能体；Claude 异步工具与风险检测；用政治经济学治理智能体",
+  "description": "Google AI Ultra 订阅可在 OpenCode、OpenClaw 等 7 款编程智能体中直接用 Gemini 4（门槛、额度与数据条款）；Anthropic 推出异步工具和自托管 Managed Agents 风险检测；Anthropic 研究多智能体的五类集体失败；Cloudflare 开源把编排写进代码的安全审计技能；附 AI 视频工作流与 X 新算法要点。",
+  "pubdate": "2026-12-10",
+  "pubdate_rfc": "Thu, 10 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-10-am",
+  "bytes": 9206430,
+  "duration": 575.373061
  }
 ]
