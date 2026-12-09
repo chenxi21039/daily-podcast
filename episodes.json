@@ -688,5 +688,15 @@
   "guid": "daily-podcast-2026-12-09-am",
   "bytes": 10995295,
   "duration": 687.177143
+ },
+ {
+  "file": "2026-12-09-pm.mp3",
+  "title": "《信任阶梯》12月9日晚场：MiniMax Code 少用一半 token；智能体的职场情商；86 个粉丝三周卖 10 万美元",
+  "description": "MiniMax Code 开源，同等得分比 Claude Code 少用 57% token，OpenRouter 实测 Claude Skills 按需加载省 91%–94% 输入；CoworkerBench 测智能体在模拟公司里的分寸，最好模型仅 68%，Factory FEII 发现推理开太高反而更差；Marc Lou 转述 86 个粉丝靠 AI 圣诞电影加 Meta 广告三周 10 万美元；Tw93 谈本分的付费设计；快讯：Hermes Agent 1.0、Perplexity Computer 自动化运行 11 月涨 5.2 倍。",
+  "pubdate": "2026-12-09",
+  "pubdate_rfc": "Wed, 09 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-09-pm",
+  "bytes": 10903344,
+  "duration": 681.430204
  }
 ]

@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》12月9日晚场：MiniMax Code 少用一半 token；智能体的职场情商；86 个粉丝三周卖 10 万美元</title>
+    <description>MiniMax Code 开源，同等得分比 Claude Code 少用 57% token，OpenRouter 实测 Claude Skills 按需加载省 91%–94% 输入；CoworkerBench 测智能体在模拟公司里的分寸，最好模型仅 68%，Factory FEII 发现推理开太高反而更差；Marc Lou 转述 86 个粉丝靠 AI 圣诞电影加 Meta 广告三周 10 万美元；Tw93 谈本分的付费设计；快讯：Hermes Agent 1.0、Perplexity Computer 自动化运行 11 月涨 5.2 倍。</description>
+    <itunes:summary>MiniMax Code 开源，同等得分比 Claude Code 少用 57% token，OpenRouter 实测 Claude Skills 按需加载省 91%–94% 输入；CoworkerBench 测智能体在模拟公司里的分寸，最好模型仅 68%，Factory FEII 发现推理开太高反而更差；Marc Lou 转述 86 个粉丝靠 AI 圣诞电影加 Meta 广告三周 10 万美元；Tw93 谈本分的付费设计；快讯：Hermes Agent 1.0、Perplexity Computer 自动化运行 11 月涨 5.2 倍。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-09-pm.mp3" length="10903344" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-09-pm</guid>
+    <pubDate>Wed, 09 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:11:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月8日早场：别再喊软件工厂，七类技术让智能体更可靠；Claude Code 顾问模式；Perplexity 让智能体接管安全运维</title>
     <description>Lauren Tan 给出替代软件工厂空话的七类具体技术，把智能体判断交给类型、测试和 CI；Claude Code 推出 advisor 顾问模式，快模型配强模型、关键时刻才出手；Perplexity 公开用智能体做几乎全部安全运维；Anthropic 前线工程师的企业智能体五阶段 13 步；宝玉谈 AI 时代设计模式为何可能有害；快讯：Codex Capture 插件、Replit 与 Google Ads 直播。</description>
     <itunes:summary>Lauren Tan 给出替代软件工厂空话的七类具体技术，把智能体判断交给类型、测试和 CI；Claude Code 推出 advisor 顾问模式，快模型配强模型、关键时刻才出手；Perplexity 公开用智能体做几乎全部安全运维；Anthropic 前线工程师的企业智能体五阶段 13 步；宝玉谈 AI 时代设计模式为何可能有害；快讯：Codex Capture 插件、Replit 与 Google Ads 直播。</itunes:summary>
