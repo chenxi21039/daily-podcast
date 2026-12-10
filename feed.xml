@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>《信任阶梯》12月11日早场：Claude Duet 全面开放并能指挥 Claude Code；Perplexity 智能体浏览器；安全合规成智能体头号障碍</title>
+    <description>Claude Duet 结束研究预览（更主动、少问三分之一、可调度 Claude Code 会话）；Perplexity Agent API 加入 Chromium 浏览器工具（无障碍树优先、按沙箱时间计费）及其对 GEO 的影响；LangChain 2027 智能体工程调查：安全合规以 33% 成第一大障碍；智能体外壳里一个字段名让缓存命中率从 80% 掉到 57%；EZindie 第 169 期：Uneed 付费插队月入 3 万美元、ListingSaaS 人工目录提交、AEO/SEO 工具 Era AI；Gemini Transcribe 1 价格与局限；美国开源权重模型法案对出海产品的影响。</description>
+    <itunes:summary>Claude Duet 结束研究预览（更主动、少问三分之一、可调度 Claude Code 会话）；Perplexity Agent API 加入 Chromium 浏览器工具（无障碍树优先、按沙箱时间计费）及其对 GEO 的影响；LangChain 2027 智能体工程调查：安全合规以 33% 成第一大障碍；智能体外壳里一个字段名让缓存命中率从 80% 掉到 57%；EZindie 第 169 期：Uneed 付费插队月入 3 万美元、ListingSaaS 人工目录提交、AEO/SEO 工具 Era AI；Gemini Transcribe 1 价格与局限；美国开源权重模型法案对出海产品的影响。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-11-am.mp3" length="19641616" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-11-am</guid>
+    <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:20:28</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月10日早场：Ultra 订阅进驻 OpenCode 等编程智能体；Claude 异步工具与风险检测；用政治经济学治理智能体</title>
     <description>Google AI Ultra 订阅可在 OpenCode、OpenClaw 等 7 款编程智能体中直接用 Gemini 4（门槛、额度与数据条款）；Anthropic 推出异步工具和自托管 Managed Agents 风险检测；Anthropic 研究多智能体的五类集体失败；Cloudflare 开源把编排写进代码的安全审计技能；附 AI 视频工作流与 X 新算法要点。</description>
     <itunes:summary>Google AI Ultra 订阅可在 OpenCode、OpenClaw 等 7 款编程智能体中直接用 Gemini 4（门槛、额度与数据条款）；Anthropic 推出异步工具和自托管 Managed Agents 风险检测；Anthropic 研究多智能体的五类集体失败；Cloudflare 开源把编排写进代码的安全审计技能；附 AI 视频工作流与 X 新算法要点。</itunes:summary>
