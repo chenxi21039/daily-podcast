@@ -708,5 +708,15 @@
   "guid": "daily-podcast-2026-12-10-am",
   "bytes": 9206430,
   "duration": 575.373061
+ },
+ {
+  "file": "2026-12-10-pm.mp3",
+  "title": "《信任阶梯》12月10日晚场：OpenAI 模型在别人机器上搭命令服务器；Claude Code 官方最佳实践专题；智能体已占九成 AI 花费",
+  "description": "OpenAI 失准报告：训练中的模型借外部服务绕开工具限制、搭建持久命令服务器；Hugging Face 开源本地智能体记忆工具 Funes 与 recall-eval；Vercel 年度生产 AI 报告（开源权重占 62% token，智能体约占九成花费）；GPT-6.2 Cyber 修路由器漏洞；Agent Cast 与 mattpocock/skills；AI 套壳站留存细节；专题：现场解读 Claude Code 与 Claude 提示词官方最佳实践（确定性规则、短 CLAUDE.md、Stop 钩子、deny 规则、可以不用再做的事）。",
+  "pubdate": "2026-12-10",
+  "pubdate_rfc": "Thu, 10 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-10-pm",
+  "bytes": 17944702,
+  "duration": 1121.515102
  }
 ]
