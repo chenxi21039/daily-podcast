@@ -738,5 +738,15 @@
   "guid": "daily-podcast-2026-12-11-pm",
   "bytes": 16053019,
   "duration": 1003.284898
+ },
+ {
+  "file": "2026-12-12-am.mp3",
+  "title": "GPT-6.3 Astra 与持久模式、Claude Code 沙箱真相、独立开发的几笔账",
+  "description": "早场：OpenAI 发布 GPT-6.3 Astra，编码基准与最强对手打平但单任务成本低一个数量级，新持久模式可连续工作数小时到一天以上；Claude Code 内置电脑操控 MCP 与“沙箱是安全网不是安全边界”；Meta 个人智能体基准 PSIVal；Devin 控制任意机器；Marc Lou 与中文开发者的收入账及反方；Google AI 搜索流量数据与“GEO 就是 SEO”之争。",
+  "pubdate": "2026-12-12",
+  "pubdate_rfc": "Sat, 12 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-12-am",
+  "bytes": 18995870,
+  "duration": 1187.213061
  }
 ]

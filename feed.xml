@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>GPT-6.3 Astra 与持久模式、Claude Code 沙箱真相、独立开发的几笔账</title>
+    <description>早场：OpenAI 发布 GPT-6.3 Astra，编码基准与最强对手打平但单任务成本低一个数量级，新持久模式可连续工作数小时到一天以上；Claude Code 内置电脑操控 MCP 与“沙箱是安全网不是安全边界”；Meta 个人智能体基准 PSIVal；Devin 控制任意机器；Marc Lou 与中文开发者的收入账及反方；Google AI 搜索流量数据与“GEO 就是 SEO”之争。</description>
+    <itunes:summary>早场：OpenAI 发布 GPT-6.3 Astra，编码基准与最强对手打平但单任务成本低一个数量级，新持久模式可连续工作数小时到一天以上；Claude Code 内置电脑操控 MCP 与“沙箱是安全网不是安全边界”；Meta 个人智能体基准 PSIVal；Devin 控制任意机器；Marc Lou 与中文开发者的收入账及反方；Google AI 搜索流量数据与“GEO 就是 SEO”之争。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-12-am.mp3" length="18995870" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-12-am</guid>
+    <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:19:47</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月11日早场：Claude Duet 全面开放并能指挥 Claude Code；Perplexity 智能体浏览器；安全合规成智能体头号障碍</title>
     <description>Claude Duet 结束研究预览（更主动、少问三分之一、可调度 Claude Code 会话）；Perplexity Agent API 加入 Chromium 浏览器工具（无障碍树优先、按沙箱时间计费）及其对 GEO 的影响；LangChain 2027 智能体工程调查：安全合规以 33% 成第一大障碍；智能体外壳里一个字段名让缓存命中率从 80% 掉到 57%；EZindie 第 169 期：Uneed 付费插队月入 3 万美元、ListingSaaS 人工目录提交、AEO/SEO 工具 Era AI；Gemini Transcribe 1 价格与局限；美国开源权重模型法案对出海产品的影响。</description>
     <itunes:summary>Claude Duet 结束研究预览（更主动、少问三分之一、可调度 Claude Code 会话）；Perplexity Agent API 加入 Chromium 浏览器工具（无障碍树优先、按沙箱时间计费）及其对 GEO 的影响；LangChain 2027 智能体工程调查：安全合规以 33% 成第一大障碍；智能体外壳里一个字段名让缓存命中率从 80% 掉到 57%；EZindie 第 169 期：Uneed 付费插队月入 3 万美元、ListingSaaS 人工目录提交、AEO/SEO 工具 Era AI；Gemini Transcribe 1 价格与局限；美国开源权重模型法案对出海产品的影响。</itunes:summary>
