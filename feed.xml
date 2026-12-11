@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>《信任阶梯》12月11日晚场：2300 行的智能体 mote；Anthropic 上调风险并放慢预训练；后台电脑操控横评</title>
+    <description>Gumroad 创始人开源 mote（四个工具、技能按需 grep、记忆进 git，token 省近十倍）；Anthropic 风险报告更新：错对齐上调为低、AI 研发自动化改为不确定，下一代预训练推迟到一月；Codex Sky 方案与开源 cua-driver 的电脑操控横评；MAI Code 2.1 以十分之一成本追平 GPT 6.2 Astra；Kimi Work 接入飞书等 30+ 办公插件；Vercel 账单爆了怎么办：Cloudflare + Hetzner 的成本账；Google Search Live 视觉响应对 GEO 的意义；OpenAI 上海全资子公司报道。</description>
+    <itunes:summary>Gumroad 创始人开源 mote（四个工具、技能按需 grep、记忆进 git，token 省近十倍）；Anthropic 风险报告更新：错对齐上调为低、AI 研发自动化改为不确定，下一代预训练推迟到一月；Codex Sky 方案与开源 cua-driver 的电脑操控横评；MAI Code 2.1 以十分之一成本追平 GPT 6.2 Astra；Kimi Work 接入飞书等 30+ 办公插件；Vercel 账单爆了怎么办：Cloudflare + Hetzner 的成本账；Google Search Live 视觉响应对 GEO 的意义；OpenAI 上海全资子公司报道。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-11-pm.mp3" length="16053019" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-11-pm</guid>
+    <pubDate>Fri, 11 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:16:43</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月10日早场：Ultra 订阅进驻 OpenCode 等编程智能体；Claude 异步工具与风险检测；用政治经济学治理智能体</title>
     <description>Google AI Ultra 订阅可在 OpenCode、OpenClaw 等 7 款编程智能体中直接用 Gemini 4（门槛、额度与数据条款）；Anthropic 推出异步工具和自托管 Managed Agents 风险检测；Anthropic 研究多智能体的五类集体失败；Cloudflare 开源把编排写进代码的安全审计技能；附 AI 视频工作流与 X 新算法要点。</description>
     <itunes:summary>Google AI Ultra 订阅可在 OpenCode、OpenClaw 等 7 款编程智能体中直接用 Gemini 4（门槛、额度与数据条款）；Anthropic 推出异步工具和自托管 Managed Agents 风险检测；Anthropic 研究多智能体的五类集体失败；Cloudflare 开源把编排写进代码的安全审计技能；附 AI 视频工作流与 X 新算法要点。</itunes:summary>
