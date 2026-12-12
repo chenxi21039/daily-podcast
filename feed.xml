@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>Astra 发布后的第三方信号、三千会话提炼的提示法、按需求清晰度路由与 MCP 密钥失窃</title>
+    <description>早场：Astra 上线后的采用热潮、Agent Arena 与 Perplexity 评测、三周半迭代和十二篇数学论文（待检验）；reach_vb 从三千个会话提炼的写需求三要素；“智能体不守规矩就让它写脚本”；Harrison Chase 按需求明确程度路由降本 42%；Claude Code 的 Learn by Doing 与内置 computer-use MCP；AMD 用智能体移植 127 个 CUDA 项目；PostHog 遭 MCP 链式攻击丢失 329 个 AI 密钥；T3 Code 0.1.16 与独立游戏潮；让 AI 读行为记录来认识自己。</description>
+    <itunes:summary>早场：Astra 上线后的采用热潮、Agent Arena 与 Perplexity 评测、三周半迭代和十二篇数学论文（待检验）；reach_vb 从三千个会话提炼的写需求三要素；“智能体不守规矩就让它写脚本”；Harrison Chase 按需求明确程度路由降本 42%；Claude Code 的 Learn by Doing 与内置 computer-use MCP；AMD 用智能体移植 127 个 CUDA 项目；PostHog 遭 MCP 链式攻击丢失 329 个 AI 密钥；T3 Code 0.1.16 与独立游戏潮；让 AI 读行为记录来认识自己。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-13-am.mp3" length="21726815" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-13-am</guid>
+    <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:22:38</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>GPT-6.3 Astra 与持久模式、Claude Code 沙箱真相、独立开发的几笔账</title>
     <description>早场：OpenAI 发布 GPT-6.3 Astra，编码基准与最强对手打平但单任务成本低一个数量级，新持久模式可连续工作数小时到一天以上；Claude Code 内置电脑操控 MCP 与“沙箱是安全网不是安全边界”；Meta 个人智能体基准 PSIVal；Devin 控制任意机器；Marc Lou 与中文开发者的收入账及反方；Google AI 搜索流量数据与“GEO 就是 SEO”之争。</description>
     <itunes:summary>早场：OpenAI 发布 GPT-6.3 Astra，编码基准与最强对手打平但单任务成本低一个数量级，新持久模式可连续工作数小时到一天以上；Claude Code 内置电脑操控 MCP 与“沙箱是安全网不是安全边界”；Meta 个人智能体基准 PSIVal；Devin 控制任意机器；Marc Lou 与中文开发者的收入账及反方；Google AI 搜索流量数据与“GEO 就是 SEO”之争。</itunes:summary>

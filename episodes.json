@@ -758,5 +758,15 @@
   "guid": "daily-podcast-2026-12-12-pm",
   "bytes": 17796327,
   "duration": 1112.241633
+ },
+ {
+  "file": "2026-12-13-am.mp3",
+  "title": "Astra 发布后的第三方信号、三千会话提炼的提示法、按需求清晰度路由与 MCP 密钥失窃",
+  "description": "早场：Astra 上线后的采用热潮、Agent Arena 与 Perplexity 评测、三周半迭代和十二篇数学论文（待检验）；reach_vb 从三千个会话提炼的写需求三要素；“智能体不守规矩就让它写脚本”；Harrison Chase 按需求明确程度路由降本 42%；Claude Code 的 Learn by Doing 与内置 computer-use MCP；AMD 用智能体移植 127 个 CUDA 项目；PostHog 遭 MCP 链式攻击丢失 329 个 AI 密钥；T3 Code 0.1.16 与独立游戏潮；让 AI 读行为记录来认识自己。",
+  "pubdate": "2026-12-13",
+  "pubdate_rfc": "Sun, 13 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-13-am",
+  "bytes": 21726815,
+  "duration": 1357.897143
  }
 ]
