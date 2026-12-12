@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>一人加智能体造出更快的推理框架、智能体 token 账、软件用完即弃与中间商风险</title>
+    <description>晚场：英伟达论文中一名工程师指挥编码智能体造出吞吐超过 vLLM 的 WeaveLayer；马斯克“智能体 token 千倍”与 OpenRouter、Citadel 数据；十条多智能体防降智铁律与 256 智能体协作实验；范凯谈轻量与重量 Bot；Greg Brockman“品味是护城河”；闲鱼禁售大模型 API 中转与免费 DeepSeek 路由的风险；谷歌知识面板与精准搜索流量。</description>
+    <itunes:summary>晚场：英伟达论文中一名工程师指挥编码智能体造出吞吐超过 vLLM 的 WeaveLayer；马斯克“智能体 token 千倍”与 OpenRouter、Citadel 数据；十条多智能体防降智铁律与 256 智能体协作实验；范凯谈轻量与重量 Bot；Greg Brockman“品味是护城河”；闲鱼禁售大模型 API 中转与免费 DeepSeek 路由的风险；谷歌知识面板与精准搜索流量。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-12-pm.mp3" length="17796327" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-12-pm</guid>
+    <pubDate>Sat, 12 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:18:32</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>《信任阶梯》12月11日早场：Claude Duet 全面开放并能指挥 Claude Code；Perplexity 智能体浏览器；安全合规成智能体头号障碍</title>
     <description>Claude Duet 结束研究预览（更主动、少问三分之一、可调度 Claude Code 会话）；Perplexity Agent API 加入 Chromium 浏览器工具（无障碍树优先、按沙箱时间计费）及其对 GEO 的影响；LangChain 2027 智能体工程调查：安全合规以 33% 成第一大障碍；智能体外壳里一个字段名让缓存命中率从 80% 掉到 57%；EZindie 第 169 期：Uneed 付费插队月入 3 万美元、ListingSaaS 人工目录提交、AEO/SEO 工具 Era AI；Gemini Transcribe 1 价格与局限；美国开源权重模型法案对出海产品的影响。</description>
     <itunes:summary>Claude Duet 结束研究预览（更主动、少问三分之一、可调度 Claude Code 会话）；Perplexity Agent API 加入 Chromium 浏览器工具（无障碍树优先、按沙箱时间计费）及其对 GEO 的影响；LangChain 2027 智能体工程调查：安全合规以 33% 成第一大障碍；智能体外壳里一个字段名让缓存命中率从 80% 掉到 57%；EZindie 第 169 期：Uneed 付费插队月入 3 万美元、ListingSaaS 人工目录提交、AEO/SEO 工具 Era AI；Gemini Transcribe 1 价格与局限；美国开源权重模型法案对出海产品的影响。</itunes:summary>

@@ -748,5 +748,15 @@
   "guid": "daily-podcast-2026-12-12-am",
   "bytes": 18995870,
   "duration": 1187.213061
+ },
+ {
+  "file": "2026-12-12-pm.mp3",
+  "title": "一人加智能体造出更快的推理框架、智能体 token 账、软件用完即弃与中间商风险",
+  "description": "晚场：英伟达论文中一名工程师指挥编码智能体造出吞吐超过 vLLM 的 WeaveLayer；马斯克“智能体 token 千倍”与 OpenRouter、Citadel 数据；十条多智能体防降智铁律与 256 智能体协作实验；范凯谈轻量与重量 Bot；Greg Brockman“品味是护城河”；闲鱼禁售大模型 API 中转与免费 DeepSeek 路由的风险；谷歌知识面板与精准搜索流量。",
+  "pubdate": "2026-12-12",
+  "pubdate_rfc": "Sat, 12 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-12-pm",
+  "bytes": 17796327,
+  "duration": 1112.241633
  }
 ]
