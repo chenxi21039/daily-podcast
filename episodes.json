@@ -768,5 +768,15 @@
   "guid": "daily-podcast-2026-12-13-am",
   "bytes": 21726815,
   "duration": 1357.897143
+ },
+ {
+  "file": "2026-12-13-pm.mp3",
+  "title": "智能体碰到钱和记忆、离专家还有多远、为智能体重写的软件与哥飞出海大会笔记",
+  "description": "晚场：牛津 EconSecBench 发现十个商务智能体都能被诱导亏钱，新加坡国立大学的记忆后门与 Tracebit 的游戏诱饵实验；Meta、MiniMax、伯克利新基准与陶哲轩谈“可验证”；Context Mode、Sculta、GCPU——开始为智能体重新设计软件；OpenRouter 付费 token 均价降 84% 的真正原因；Theo 吐槽远程控制与 Armin Ronacher 用智能体修路由器；深圳哥飞出海大会笔记：做老词、做常青需求；十个能直接喊给 AI 的前端交互黑话与 CLS。",
+  "pubdate": "2026-12-13",
+  "pubdate_rfc": "Sun, 13 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-13-pm",
+  "bytes": 23286221,
+  "duration": 1455.36
  }
 ]

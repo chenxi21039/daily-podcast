@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>智能体碰到钱和记忆、离专家还有多远、为智能体重写的软件与哥飞出海大会笔记</title>
+    <description>晚场：牛津 EconSecBench 发现十个商务智能体都能被诱导亏钱，新加坡国立大学的记忆后门与 Tracebit 的游戏诱饵实验；Meta、MiniMax、伯克利新基准与陶哲轩谈“可验证”；Context Mode、Sculta、GCPU——开始为智能体重新设计软件；OpenRouter 付费 token 均价降 84% 的真正原因；Theo 吐槽远程控制与 Armin Ronacher 用智能体修路由器；深圳哥飞出海大会笔记：做老词、做常青需求；十个能直接喊给 AI 的前端交互黑话与 CLS。</description>
+    <itunes:summary>晚场：牛津 EconSecBench 发现十个商务智能体都能被诱导亏钱，新加坡国立大学的记忆后门与 Tracebit 的游戏诱饵实验；Meta、MiniMax、伯克利新基准与陶哲轩谈“可验证”；Context Mode、Sculta、GCPU——开始为智能体重新设计软件；OpenRouter 付费 token 均价降 84% 的真正原因；Theo 吐槽远程控制与 Armin Ronacher 用智能体修路由器；深圳哥飞出海大会笔记：做老词、做常青需求；十个能直接喊给 AI 的前端交互黑话与 CLS。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-13-pm.mp3" length="23286221" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-13-pm</guid>
+    <pubDate>Sun, 13 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:24:15</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>GPT-6.3 Astra 与持久模式、Claude Code 沙箱真相、独立开发的几笔账</title>
     <description>早场：OpenAI 发布 GPT-6.3 Astra，编码基准与最强对手打平但单任务成本低一个数量级，新持久模式可连续工作数小时到一天以上；Claude Code 内置电脑操控 MCP 与“沙箱是安全网不是安全边界”；Meta 个人智能体基准 PSIVal；Devin 控制任意机器；Marc Lou 与中文开发者的收入账及反方；Google AI 搜索流量数据与“GEO 就是 SEO”之争。</description>
     <itunes:summary>早场：OpenAI 发布 GPT-6.3 Astra，编码基准与最强对手打平但单任务成本低一个数量级，新持久模式可连续工作数小时到一天以上；Claude Code 内置电脑操控 MCP 与“沙箱是安全网不是安全边界”；Meta 个人智能体基准 PSIVal；Devin 控制任意机器；Marc Lou 与中文开发者的收入账及反方；Google AI 搜索流量数据与“GEO 就是 SEO”之争。</itunes:summary>
