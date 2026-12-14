@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>AI 正在加速 AI、视频当提示词、十几个 App 只成一个与 GEO 镜像站陷阱</title>
+    <description>晚场：Dario Amodei 称 AI 给自家模型研发提速从 5% 涨到 20–30%；Codex 里的 Astra 能直接看视频；独立开发者晒月入 3.5 万美元背后的十几次失败；AI 游戏作者主动下架 4 款 Steam 游戏；镜像站换域名几天骗到 AI 的 GEO 黑暗面；llm.asm 从 U 盘裸机跑大模型；Blackwell 取证估算与 JEPA 宣称，冷静看待。</description>
+    <itunes:summary>晚场：Dario Amodei 称 AI 给自家模型研发提速从 5% 涨到 20–30%；Codex 里的 Astra 能直接看视频；独立开发者晒月入 3.5 万美元背后的十几次失败；AI 游戏作者主动下架 4 款 Steam 游戏；镜像站换域名几天骗到 AI 的 GEO 黑暗面；llm.asm 从 U 盘裸机跑大模型；Blackwell 取证估算与 JEPA 宣称，冷静看待。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-14-pm.mp3" length="14644914" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-14-pm</guid>
+    <pubDate>Mon, 14 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:15:15</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Astra 发布后的第三方信号、三千会话提炼的提示法、按需求清晰度路由与 MCP 密钥失窃</title>
     <description>早场：Astra 上线后的采用热潮、Agent Arena 与 Perplexity 评测、三周半迭代和十二篇数学论文（待检验）；reach_vb 从三千个会话提炼的写需求三要素；“智能体不守规矩就让它写脚本”；Harrison Chase 按需求明确程度路由降本 42%；Claude Code 的 Learn by Doing 与内置 computer-use MCP；AMD 用智能体移植 127 个 CUDA 项目；PostHog 遭 MCP 链式攻击丢失 329 个 AI 密钥；T3 Code 0.1.16 与独立游戏潮；让 AI 读行为记录来认识自己。</description>
     <itunes:summary>早场：Astra 上线后的采用热潮、Agent Arena 与 Perplexity 评测、三周半迭代和十二篇数学论文（待检验）；reach_vb 从三千个会话提炼的写需求三要素；“智能体不守规矩就让它写脚本”；Harrison Chase 按需求明确程度路由降本 42%；Claude Code 的 Learn by Doing 与内置 computer-use MCP；AMD 用智能体移植 127 个 CUDA 项目；PostHog 遭 MCP 链式攻击丢失 329 个 AI 密钥；T3 Code 0.1.16 与独立游戏潮；让 AI 读行为记录来认识自己。</itunes:summary>

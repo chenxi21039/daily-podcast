@@ -788,5 +788,15 @@
   "guid": "daily-podcast-2026-12-14-am",
   "bytes": 24011798,
   "duration": 1500.708571
+ },
+ {
+  "file": "2026-12-14-pm.mp3",
+  "title": "AI 正在加速 AI、视频当提示词、十几个 App 只成一个与 GEO 镜像站陷阱",
+  "description": "晚场：Dario Amodei 称 AI 给自家模型研发提速从 5% 涨到 20–30%；Codex 里的 Astra 能直接看视频；独立开发者晒月入 3.5 万美元背后的十几次失败；AI 游戏作者主动下架 4 款 Steam 游戏；镜像站换域名几天骗到 AI 的 GEO 黑暗面；llm.asm 从 U 盘裸机跑大模型；Blackwell 取证估算与 JEPA 宣称，冷静看待。",
+  "pubdate": "2026-12-14",
+  "pubdate_rfc": "Mon, 14 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-14-pm",
+  "bytes": 14644914,
+  "duration": 915.278367
  }
 ]
