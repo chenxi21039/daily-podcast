@@ -808,5 +808,15 @@
   "guid": "daily-podcast-2026-12-15-am",
   "bytes": 17908340,
   "duration": 1119.242449
+ },
+ {
+  "file": "2026-12-15-pm.mp3",
+  "title": "四万智能体的组织学、Claude Code 十条做法与智能体落地清单",
+  "description": "晚场：Anthropic 用八个月数据讲智能体团队规模化（4.3 万智能体对 5300 名员工、团队规模系数）；Addy Osmani 长文《我怎么用 Claude Code 做应用》十条做法：要整个成品、编排子会话、让应用可被 Claude 自测、用 TLA+ 查状态机；Claude 官方企业智能体基础设施清单；Sakana Code 开源与 Fugu Max v2；Theo 的“烂软件零容忍”与 AI 一把梭项目安全；Anthropic 经济指数；一人公司收入两极分化与 levelsio 的关注名单。",
+  "pubdate": "2026-12-15",
+  "pubdate_rfc": "Tue, 15 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-15-pm",
+  "bytes": 19271723,
+  "duration": 1204.453878
  }
 ]
