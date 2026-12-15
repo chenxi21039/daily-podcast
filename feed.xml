@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>Claude Code 评测爬山法、智能体外壳的成本账与 OpenAI 企业报告</title>
+    <description>早场：Claude 官方与 Addy Osmani 讲怎么用 Claude Code 建评测、做爬山优化（build-eval、hillclimb、留出集、对抗采样）；Harness Bench 等测评显示同一模型换外壳成本差一倍多；OpenAI 企业报告称头部企业差距扩大到 8.1 倍；Claude Code 语音对话与 ChatGPT dotmail；ChatGPT/Codex 插件两个月涨到 2.5 万；levelsio 晒 ChartMogul 小 SaaS 增长塌方数据；Gemini Decision 2 不收输出费的决策模型与 SEO 大规模打分。</description>
+    <itunes:summary>早场：Claude 官方与 Addy Osmani 讲怎么用 Claude Code 建评测、做爬山优化（build-eval、hillclimb、留出集、对抗采样）；Harness Bench 等测评显示同一模型换外壳成本差一倍多；OpenAI 企业报告称头部企业差距扩大到 8.1 倍；Claude Code 语音对话与 ChatGPT dotmail；ChatGPT/Codex 插件两个月涨到 2.5 万；levelsio 晒 ChartMogul 小 SaaS 增长塌方数据；Gemini Decision 2 不收输出费的决策模型与 SEO 大规模打分。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-16-am.mp3" length="20869998" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-16-am</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:21:44</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Skydive 前台动手、Gemini 后台跑腿、DeepSeek 开源追平与智能体护栏</title>
     <description>早场：OpenAI 发布 Skydive，ChatGPT 用语音实时操控电脑，Chat 与 Work 合并；Google 新版 Gemini 智能体一条对话后台办事；DeepSeek V4.1-Flash-1214 智能体能力大涨、MIT 开源、模型参与自身训练；Perplexity 研究：强弱模型协作胜过路由；Devin Outcomes 让智能体对指标负责；倒金字塔约束提示词、Claude Code 新功能与 Astra 对齐指数下滑；AI 代理公司、短视频分发与 AI 广告素材，以及反方追问。</description>
     <itunes:summary>早场：OpenAI 发布 Skydive，ChatGPT 用语音实时操控电脑，Chat 与 Work 合并；Google 新版 Gemini 智能体一条对话后台办事；DeepSeek V4.1-Flash-1214 智能体能力大涨、MIT 开源、模型参与自身训练；Perplexity 研究：强弱模型协作胜过路由；Devin Outcomes 让智能体对指标负责；倒金字塔约束提示词、Claude Code 新功能与 Astra 对齐指数下滑；AI 代理公司、短视频分发与 AI 广告素材，以及反方追问。</itunes:summary>

@@ -818,5 +818,15 @@
   "guid": "daily-podcast-2026-12-15-pm",
   "bytes": 19271723,
   "duration": 1204.453878
+ },
+ {
+  "file": "2026-12-16-am.mp3",
+  "title": "Claude Code 评测爬山法、智能体外壳的成本账与 OpenAI 企业报告",
+  "description": "早场：Claude 官方与 Addy Osmani 讲怎么用 Claude Code 建评测、做爬山优化（build-eval、hillclimb、留出集、对抗采样）；Harness Bench 等测评显示同一模型换外壳成本差一倍多；OpenAI 企业报告称头部企业差距扩大到 8.1 倍；Claude Code 语音对话与 ChatGPT dotmail；ChatGPT/Codex 插件两个月涨到 2.5 万；levelsio 晒 ChartMogul 小 SaaS 增长塌方数据；Gemini Decision 2 不收输出费的决策模型与 SEO 大规模打分。",
+  "pubdate": "2026-12-16",
+  "pubdate_rfc": "Wed, 16 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-16-am",
+  "bytes": 20869998,
+  "duration": 1304.346122
  }
 ]
