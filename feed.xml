@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>Skydive 被逆向、决策模型开源上 Ollama、MiniMax 上美国基础设施与“看 AI 推荐谁”的 GEO 法</title>
+    <description>晚场：OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall、Opensky 出现；英伟达开源决策模型 Nemotron 3.5 Decision 上线 Ollama，“决策模型”成为独立品类；FinRobot 坚持数字由代码算、模型只写分析；MiniMax M4 登顶 Fireworks SII 开源权重榜并通过合作伙伴上线美国基础设施；独立开发者的平台内分发与 Logo 观念；先看 AI 推荐谁的 GEO 方法，以及 SEO 工具的“陨落”。</description>
+    <itunes:summary>晚场：OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall、Opensky 出现；英伟达开源决策模型 Nemotron 3.5 Decision 上线 Ollama，“决策模型”成为独立品类；FinRobot 坚持数字由代码算、模型只写分析；MiniMax M4 登顶 Fireworks SII 开源权重榜并通过合作伙伴上线美国基础设施；独立开发者的平台内分发与 Logo 观念；先看 AI 推荐谁的 GEO 方法，以及 SEO 工具的“陨落”。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-17-pm.mp3" length="18536114" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-17-pm</guid>
+    <pubDate>Thu, 17 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:19:18</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Claude Code 评测爬山法、智能体外壳的成本账与 OpenAI 企业报告</title>
     <description>早场：Claude 官方与 Addy Osmani 讲怎么用 Claude Code 建评测、做爬山优化（build-eval、hillclimb、留出集、对抗采样）；Harness Bench 等测评显示同一模型换外壳成本差一倍多；OpenAI 企业报告称头部企业差距扩大到 8.1 倍；Claude Code 语音对话与 ChatGPT dotmail；ChatGPT/Codex 插件两个月涨到 2.5 万；levelsio 晒 ChartMogul 小 SaaS 增长塌方数据；Gemini Decision 2 不收输出费的决策模型与 SEO 大规模打分。</description>
     <itunes:summary>早场：Claude 官方与 Addy Osmani 讲怎么用 Claude Code 建评测、做爬山优化（build-eval、hillclimb、留出集、对抗采样）；Harness Bench 等测评显示同一模型换外壳成本差一倍多；OpenAI 企业报告称头部企业差距扩大到 8.1 倍；Claude Code 语音对话与 ChatGPT dotmail；ChatGPT/Codex 插件两个月涨到 2.5 万；levelsio 晒 ChartMogul 小 SaaS 增长塌方数据；Gemini Decision 2 不收输出费的决策模型与 SEO 大规模打分。</itunes:summary>
