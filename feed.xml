@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>Claude Code /ship 与“替我批准”、智能体轨迹评估模型 raven-1 与 WebMCP</title>
+    <description>早场：Claude Code 推出 /ship 自动提交开 PR 并跟进七天，Codex 默认“替我批准”；LangChain 发布轨迹评估模型 raven-1，成本约为大模型评审的 1/450；Replit 收购 Cline、Cognition 收购 Zellic 与 V12；Anthropic 解释 Claude 封号增多（含不受支持地区）；Gemini Mac 免费电脑操作对比 Skydive 按秒扣额度；Marc Lou 十五万美元黑客松 30 天合计收入 90.4 万美元；EZindie 第 170 期 MailCheap 与 ProductsFarm；Vercel 详解 WebMCP，GEO 从被引用走向被调用。</description>
+    <itunes:summary>早场：Claude Code 推出 /ship 自动提交开 PR 并跟进七天，Codex 默认“替我批准”；LangChain 发布轨迹评估模型 raven-1，成本约为大模型评审的 1/450；Replit 收购 Cline、Cognition 收购 Zellic 与 V12；Anthropic 解释 Claude 封号增多（含不受支持地区）；Gemini Mac 免费电脑操作对比 Skydive 按秒扣额度；Marc Lou 十五万美元黑客松 30 天合计收入 90.4 万美元；EZindie 第 170 期 MailCheap 与 ProductsFarm；Vercel 详解 WebMCP，GEO 从被引用走向被调用。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-17-am.mp3" length="26822991" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-17-am</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:27:56</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Claude Code 评测爬山法、智能体外壳的成本账与 OpenAI 企业报告</title>
     <description>早场：Claude 官方与 Addy Osmani 讲怎么用 Claude Code 建评测、做爬山优化（build-eval、hillclimb、留出集、对抗采样）；Harness Bench 等测评显示同一模型换外壳成本差一倍多；OpenAI 企业报告称头部企业差距扩大到 8.1 倍；Claude Code 语音对话与 ChatGPT dotmail；ChatGPT/Codex 插件两个月涨到 2.5 万；levelsio 晒 ChartMogul 小 SaaS 增长塌方数据；Gemini Decision 2 不收输出费的决策模型与 SEO 大规模打分。</description>
     <itunes:summary>早场：Claude 官方与 Addy Osmani 讲怎么用 Claude Code 建评测、做爬山优化（build-eval、hillclimb、留出集、对抗采样）；Harness Bench 等测评显示同一模型换外壳成本差一倍多；OpenAI 企业报告称头部企业差距扩大到 8.1 倍；Claude Code 语音对话与 ChatGPT dotmail；ChatGPT/Codex 插件两个月涨到 2.5 万；levelsio 晒 ChartMogul 小 SaaS 增长塌方数据；Gemini Decision 2 不收输出费的决策模型与 SEO 大规模打分。</itunes:summary>

@@ -828,5 +828,15 @@
   "guid": "daily-podcast-2026-12-16-am",
   "bytes": 20869998,
   "duration": 1304.346122
+ },
+ {
+  "file": "2026-12-17-am.mp3",
+  "title": "Claude Code /ship 与“替我批准”、智能体轨迹评估模型 raven-1 与 WebMCP",
+  "description": "早场：Claude Code 推出 /ship 自动提交开 PR 并跟进七天，Codex 默认“替我批准”；LangChain 发布轨迹评估模型 raven-1，成本约为大模型评审的 1/450；Replit 收购 Cline、Cognition 收购 Zellic 与 V12；Anthropic 解释 Claude 封号增多（含不受支持地区）；Gemini Mac 免费电脑操作对比 Skydive 按秒扣额度；Marc Lou 十五万美元黑客松 30 天合计收入 90.4 万美元；EZindie 第 170 期 MailCheap 与 ProductsFarm；Vercel 详解 WebMCP，GEO 从被引用走向被调用。",
+  "pubdate": "2026-12-17",
+  "pubdate_rfc": "Thu, 17 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-17-am",
+  "bytes": 26822991,
+  "duration": 1676.408163
  }
 ]
