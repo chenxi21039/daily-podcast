@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>Claude Code 重写最佳实践、智能体外壳与多模型路由、谷歌托管沙盒、Mistral NemoChonks 与 GEO 双盲区</title>
+    <description>2026-12-18 早场：1）Claude Code 最佳实践从提示词转向运行环境配置（/doctor prompt-audit、Auto Mode 与云端沙盒）、桌面端边干活边回消息与 Artifacts 分层；2）Perplexity 拆解智能体计算机架构，联动 Cognition Devin 路由 Gemini 4 Neon 与 Vercel 推荐 DeepSeek V4.1 Flash 子任务委派；3）Google AI Studio 推出 Gemini API Managed Agents 单次调用拉起托管 Linux 沙盒；4）Mistral 联合 NVIDIA 发布开源权重模型 NemoChonks（95B/7B 与 422B/24B）；5）Thinking Machines Lab 发布实时并行交互模型 Inkling Interaction；6）网站出海 72 小时 5480 美元流水的新词时间差、生命周期定价与 MoR 收款复盘；7）SEO/GEO 实操双盲区：robots.txt 放行 AI 检索爬虫与拦截 LLM 编造的 404 幻觉链接。</description>
+    <itunes:summary>2026-12-18 早场：1）Claude Code 最佳实践从提示词转向运行环境配置（/doctor prompt-audit、Auto Mode 与云端沙盒）、桌面端边干活边回消息与 Artifacts 分层；2）Perplexity 拆解智能体计算机架构，联动 Cognition Devin 路由 Gemini 4 Neon 与 Vercel 推荐 DeepSeek V4.1 Flash 子任务委派；3）Google AI Studio 推出 Gemini API Managed Agents 单次调用拉起托管 Linux 沙盒；4）Mistral 联合 NVIDIA 发布开源权重模型 NemoChonks（95B/7B 与 422B/24B）；5）Thinking Machines Lab 发布实时并行交互模型 Inkling Interaction；6）网站出海 72 小时 5480 美元流水的新词时间差、生命周期定价与 MoR 收款复盘；7）SEO/GEO 实操双盲区：robots.txt 放行 AI 检索爬虫与拦截 LLM 编造的 404 幻觉链接。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-18-am.mp3" length="22742456" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-18-am</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:23:41</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Claude Code /ship 与“替我批准”、智能体轨迹评估模型 raven-1 与 WebMCP</title>
     <description>早场：Claude Code 推出 /ship 自动提交开 PR 并跟进七天，Codex 默认“替我批准”；LangChain 发布轨迹评估模型 raven-1，成本约为大模型评审的 1/450；Replit 收购 Cline、Cognition 收购 Zellic 与 V12；Anthropic 解释 Claude 封号增多（含不受支持地区）；Gemini Mac 免费电脑操作对比 Skydive 按秒扣额度；Marc Lou 十五万美元黑客松 30 天合计收入 90.4 万美元；EZindie 第 170 期 MailCheap 与 ProductsFarm；Vercel 详解 WebMCP，GEO 从被引用走向被调用。</description>
     <itunes:summary>早场：Claude Code 推出 /ship 自动提交开 PR 并跟进七天，Codex 默认“替我批准”；LangChain 发布轨迹评估模型 raven-1，成本约为大模型评审的 1/450；Replit 收购 Cline、Cognition 收购 Zellic 与 V12；Anthropic 解释 Claude 封号增多（含不受支持地区）；Gemini Mac 免费电脑操作对比 Skydive 按秒扣额度；Marc Lou 十五万美元黑客松 30 天合计收入 90.4 万美元；EZindie 第 170 期 MailCheap 与 ProductsFarm；Vercel 详解 WebMCP，GEO 从被引用走向被调用。</itunes:summary>

@@ -848,5 +848,15 @@
   "guid": "daily-podcast-2026-12-17-pm",
   "bytes": 18536114,
   "duration": 1158.478367
+ },
+ {
+  "file": "2026-12-18-am.mp3",
+  "title": "Claude Code 重写最佳实践、智能体外壳与多模型路由、谷歌托管沙盒、Mistral NemoChonks 与 GEO 双盲区",
+  "description": "2026-12-18 早场：1）Claude Code 最佳实践从提示词转向运行环境配置（/doctor prompt-audit、Auto Mode 与云端沙盒）、桌面端边干活边回消息与 Artifacts 分层；2）Perplexity 拆解智能体计算机架构，联动 Cognition Devin 路由 Gemini 4 Neon 与 Vercel 推荐 DeepSeek V4.1 Flash 子任务委派；3）Google AI Studio 推出 Gemini API Managed Agents 单次调用拉起托管 Linux 沙盒；4）Mistral 联合 NVIDIA 发布开源权重模型 NemoChonks（95B/7B 与 422B/24B）；5）Thinking Machines Lab 发布实时并行交互模型 Inkling Interaction；6）网站出海 72 小时 5480 美元流水的新词时间差、生命周期定价与 MoR 收款复盘；7）SEO/GEO 实操双盲区：robots.txt 放行 AI 检索爬虫与拦截 LLM 编造的 404 幻觉链接。",
+  "pubdate": "2026-12-18",
+  "pubdate_rfc": "Fri, 18 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-18-am",
+  "bytes": 22742456,
+  "duration": 1421.374694
  }
 ]
