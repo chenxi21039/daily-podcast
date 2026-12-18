@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>Addy Osmani 谈编码智能体验证回路、Perplexity 开源九美分多智能体模型、Grok 排期与 207 万月访问英文工具站</title>
+    <description>2026-12-18 晚场：1）Addy Osmani 新长文《Testing for coding agents》：五条自动化验证标准与单测/集成/E2E 契约；2）Perplexity 基于 GLM-5.3-Flash 开源 321B MoE 多智能体研究模型 Hydra 1 Flash（12000 并发 Web 沙盒异步 RL，单任务 9 美分）与 Decider 决策模型；3）Elon Musk 公布 Grok 4.8/4.9 与 3.6T 循环架构排期，Theo 吐槽上下文压缩不该泄露给用户；4）Anthropic 1 亿美元 Claude Conjectures 与 DeepMind AlphaProof Code 机器码级验证 Signal；5）卡兹克 GPT-6.3 Astra + Blender 圆明园工程流与 Zesee 微信遥控 ChatCut 剪辑；6）Pieter Levels 复盘向内容分发转型及 YouTube 赞助思路；7）个人英文站 The Face Report 9 个月月访问 207 万的 SEO 与四线变现拆解。</description>
+    <itunes:summary>2026-12-18 晚场：1）Addy Osmani 新长文《Testing for coding agents》：五条自动化验证标准与单测/集成/E2E 契约；2）Perplexity 基于 GLM-5.3-Flash 开源 321B MoE 多智能体研究模型 Hydra 1 Flash（12000 并发 Web 沙盒异步 RL，单任务 9 美分）与 Decider 决策模型；3）Elon Musk 公布 Grok 4.8/4.9 与 3.6T 循环架构排期，Theo 吐槽上下文压缩不该泄露给用户；4）Anthropic 1 亿美元 Claude Conjectures 与 DeepMind AlphaProof Code 机器码级验证 Signal；5）卡兹克 GPT-6.3 Astra + Blender 圆明园工程流与 Zesee 微信遥控 ChatCut 剪辑；6）Pieter Levels 复盘向内容分发转型及 YouTube 赞助思路；7）个人英文站 The Face Report 9 个月月访问 207 万的 SEO 与四线变现拆解。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-18-pm.mp3" length="28906100" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-18-pm</guid>
+    <pubDate>Fri, 18 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:30:07</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Claude Code /ship 与“替我批准”、智能体轨迹评估模型 raven-1 与 WebMCP</title>
     <description>早场：Claude Code 推出 /ship 自动提交开 PR 并跟进七天，Codex 默认“替我批准”；LangChain 发布轨迹评估模型 raven-1，成本约为大模型评审的 1/450；Replit 收购 Cline、Cognition 收购 Zellic 与 V12；Anthropic 解释 Claude 封号增多（含不受支持地区）；Gemini Mac 免费电脑操作对比 Skydive 按秒扣额度；Marc Lou 十五万美元黑客松 30 天合计收入 90.4 万美元；EZindie 第 170 期 MailCheap 与 ProductsFarm；Vercel 详解 WebMCP，GEO 从被引用走向被调用。</description>
     <itunes:summary>早场：Claude Code 推出 /ship 自动提交开 PR 并跟进七天，Codex 默认“替我批准”；LangChain 发布轨迹评估模型 raven-1，成本约为大模型评审的 1/450；Replit 收购 Cline、Cognition 收购 Zellic 与 V12；Anthropic 解释 Claude 封号增多（含不受支持地区）；Gemini Mac 免费电脑操作对比 Skydive 按秒扣额度；Marc Lou 十五万美元黑客松 30 天合计收入 90.4 万美元；EZindie 第 170 期 MailCheap 与 ProductsFarm；Vercel 详解 WebMCP，GEO 从被引用走向被调用。</itunes:summary>

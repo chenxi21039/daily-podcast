@@ -858,5 +858,15 @@
   "guid": "daily-podcast-2026-12-18-am",
   "bytes": 22742456,
   "duration": 1421.374694
+ },
+ {
+  "file": "2026-12-18-pm.mp3",
+  "title": "Addy Osmani 谈编码智能体验证回路、Perplexity 开源九美分多智能体模型、Grok 排期与 207 万月访问英文工具站",
+  "description": "2026-12-18 晚场：1）Addy Osmani 新长文《Testing for coding agents》：五条自动化验证标准与单测/集成/E2E 契约；2）Perplexity 基于 GLM-5.3-Flash 开源 321B MoE 多智能体研究模型 Hydra 1 Flash（12000 并发 Web 沙盒异步 RL，单任务 9 美分）与 Decider 决策模型；3）Elon Musk 公布 Grok 4.8/4.9 与 3.6T 循环架构排期，Theo 吐槽上下文压缩不该泄露给用户；4）Anthropic 1 亿美元 Claude Conjectures 与 DeepMind AlphaProof Code 机器码级验证 Signal；5）卡兹克 GPT-6.3 Astra + Blender 圆明园工程流与 Zesee 微信遥控 ChatCut 剪辑；6）Pieter Levels 复盘向内容分发转型及 YouTube 赞助思路；7）个人英文站 The Face Report 9 个月月访问 207 万的 SEO 与四线变现拆解。",
+  "pubdate": "2026-12-18",
+  "pubdate_rfc": "Fri, 18 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-18-pm",
+  "bytes": 28906100,
+  "duration": 1806.602449
  }
 ]
