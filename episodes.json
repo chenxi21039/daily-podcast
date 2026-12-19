@@ -878,5 +878,15 @@
   "guid": "daily-podcast-2026-12-19-am",
   "bytes": 18645202,
   "duration": 1165.296327
+ },
+ {
+  "file": "2026-12-19-pm.mp3",
+  "title": "晚场：Anthropic 封锁预训练研究、Vending-Bench 3 估值差 5.7 倍、Grok Build 上线云端 Mac",
+  "description": "十二月十九日晚场七条：Anthropic 宣布下一代 Opus 起封锁 LLM 预训练研究并放缓公开模型 AI 研发能力；Andon Labs 发布 Vending-Bench 3，GPT-6.3 Astra 平均企业估值 73,596 美元领先 Claude Fable 5.2 达 5.7 倍；Grok Build 上线云端 macOS（20G）/ Windows（16G）/ Linux 虚拟机；Addy Osmani 的 Claude Code E2E 验证闭环与 RSI-Audit 论文对照；T3 Code 0.1.17 六天 2500+ 改动；Elad Gil 2027 十倍加速与 AI Taste；DeepSeek V4 生产 KV 缓存最高 97.6% 与 Kimi K3.2 Flash 曝光。",
+  "pubdate": "2026-12-19",
+  "pubdate_rfc": "Sat, 19 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-19-pm",
+  "bytes": 26756536,
+  "duration": 1672.254694
  }
 ]

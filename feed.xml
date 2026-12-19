@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>晚场：Anthropic 封锁预训练研究、Vending-Bench 3 估值差 5.7 倍、Grok Build 上线云端 Mac</title>
+    <description>十二月十九日晚场七条：Anthropic 宣布下一代 Opus 起封锁 LLM 预训练研究并放缓公开模型 AI 研发能力；Andon Labs 发布 Vending-Bench 3，GPT-6.3 Astra 平均企业估值 73,596 美元领先 Claude Fable 5.2 达 5.7 倍；Grok Build 上线云端 macOS（20G）/ Windows（16G）/ Linux 虚拟机；Addy Osmani 的 Claude Code E2E 验证闭环与 RSI-Audit 论文对照；T3 Code 0.1.17 六天 2500+ 改动；Elad Gil 2027 十倍加速与 AI Taste；DeepSeek V4 生产 KV 缓存最高 97.6% 与 Kimi K3.2 Flash 曝光。</description>
+    <itunes:summary>十二月十九日晚场七条：Anthropic 宣布下一代 Opus 起封锁 LLM 预训练研究并放缓公开模型 AI 研发能力；Andon Labs 发布 Vending-Bench 3，GPT-6.3 Astra 平均企业估值 73,596 美元领先 Claude Fable 5.2 达 5.7 倍；Grok Build 上线云端 macOS（20G）/ Windows（16G）/ Linux 虚拟机；Addy Osmani 的 Claude Code E2E 验证闭环与 RSI-Audit 论文对照；T3 Code 0.1.17 六天 2500+ 改动；Elad Gil 2027 十倍加速与 AI Taste；DeepSeek V4 生产 KV 缓存最高 97.6% 与 Kimi K3.2 Flash 曝光。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-19-pm.mp3" length="26756536" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-19-pm</guid>
+    <pubDate>Sat, 19 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:27:52</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Claude Code 重写最佳实践、智能体外壳与多模型路由、谷歌托管沙盒、Mistral NemoChonks 与 GEO 双盲区</title>
     <description>2026-12-18 早场：1）Claude Code 最佳实践从提示词转向运行环境配置（/doctor prompt-audit、Auto Mode 与云端沙盒）、桌面端边干活边回消息与 Artifacts 分层；2）Perplexity 拆解智能体计算机架构，联动 Cognition Devin 路由 Gemini 4 Neon 与 Vercel 推荐 DeepSeek V4.1 Flash 子任务委派；3）Google AI Studio 推出 Gemini API Managed Agents 单次调用拉起托管 Linux 沙盒；4）Mistral 联合 NVIDIA 发布开源权重模型 NemoChonks（95B/7B 与 422B/24B）；5）Thinking Machines Lab 发布实时并行交互模型 Inkling Interaction；6）网站出海 72 小时 5480 美元流水的新词时间差、生命周期定价与 MoR 收款复盘；7）SEO/GEO 实操双盲区：robots.txt 放行 AI 检索爬虫与拦截 LLM 编造的 404 幻觉链接。</description>
     <itunes:summary>2026-12-18 早场：1）Claude Code 最佳实践从提示词转向运行环境配置（/doctor prompt-audit、Auto Mode 与云端沙盒）、桌面端边干活边回消息与 Artifacts 分层；2）Perplexity 拆解智能体计算机架构，联动 Cognition Devin 路由 Gemini 4 Neon 与 Vercel 推荐 DeepSeek V4.1 Flash 子任务委派；3）Google AI Studio 推出 Gemini API Managed Agents 单次调用拉起托管 Linux 沙盒；4）Mistral 联合 NVIDIA 发布开源权重模型 NemoChonks（95B/7B 与 422B/24B）；5）Thinking Machines Lab 发布实时并行交互模型 Inkling Interaction；6）网站出海 72 小时 5480 美元流水的新词时间差、生命周期定价与 MoR 收款复盘；7）SEO/GEO 实操双盲区：robots.txt 放行 AI 检索爬虫与拦截 LLM 编造的 404 幻觉链接。</itunes:summary>
