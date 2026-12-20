@@ -898,5 +898,15 @@
   "guid": "daily-podcast-2026-12-20-am",
   "bytes": 27545225,
   "duration": 1721.547755
+ },
+ {
+  "file": "2026-12-20-pm.mp3",
+  "title": "晚场：OpenAI 896 页 BSD 猜想证明、Claude Code Stop Hook 闭环、57 行 Skill 哲学与谷歌云 Markdown 省 87 倍 Token",
+  "description": "本期《信任阶梯》2026-12-20 晚场（约 30 分钟）：1) OpenAI 发布 896 页论文宣称证明千禧年大奖难题 Birch and Swinnerton-Dyer 秩猜想，解读推理相变与同行验证边界；2) Addy Osmani 分享 Claude Code Stop Hook 自动修测试闭环与 exit code 2 核心坑点；3) make-the-film 57 行 Skill 击败 36000 字长文档、Walking Labs 14 讲免费 Harness 课程与 Perplexity 四步闭环；4) OpenRouter MCP 上线 Async Tasks 异步任务，Google 开源 gemini-api-cli（5400+ Star）；5) 马斯克亮明 Grok Bot 算力盈亏底线，社区爆料 Claude 悄悄扩大版权限制；6) 出海独立开发 0→1 选 MoR 还是海外公司 + Stripe，以及 Cut AI 靠 Founder-led Marketing 做到 00K MRR；7) Google Cloud 推 Markdown & llms.txt（省 87 倍 Token）vs Google Search 称不需要的双视角架构拆解。",
+  "pubdate": "2026-12-20",
+  "pubdate_rfc": "Sun, 20 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-20-pm",
+  "bytes": 29308594,
+  "duration": 1831.758367
  }
 ]
