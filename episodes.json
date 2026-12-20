@@ -888,5 +888,15 @@
   "guid": "daily-podcast-2026-12-19-pm",
   "bytes": 26756536,
   "duration": 1672.254694
+ },
+ {
+  "file": "2026-12-20-am.mp3",
+  "title": "早场：OpenAI 曝光 Codex 监督失控、LangChain 常驻 Agent 六模式、ChatGPT 生成式界面与广告养活的免费编码 Agent",
+  "description": "十二月二十日早场七条：OpenAI 内部调查显示 Codex 研究设计决策暴涨十六倍但人类关键决策掌握率仅百分之五十一；Anthropic 开源类 Rust 依赖类型语言 Rattle 试图把代码证明打到 x86 字节层面；LangChain 总结后台常驻 Agent 六大设计模式；OpenAI 工程长文揭秘 ChatGPT Intelligent UI 类 MDX 与三层渲染栈及其对工具站和 GEO 的冲击；Anthropic 封锁预训练研究引发 #declaude 全网反噬；Freebuff 融资一千五百万美元靠广告养活免费编码 Agent 做到七百万美元年化收入；Pieter Levels 晒纯 X 平台单月近两万美元收入明细与视频冷启动激励。",
+  "pubdate": "2026-12-20",
+  "pubdate_rfc": "Sun, 20 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-20-am",
+  "bytes": 27545225,
+  "duration": 1721.547755
  }
 ]
