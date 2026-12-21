@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>晚场：Anthropic 封杀预训练引爆 #DeClaude｜OpenAI EIM1 Agent 写诗办婚礼｜ChatGPT 广告主暴增 300 倍</title>
+    <description>本期 6 组核心动态：1) Anthropic 宣布下一代 Opus 封杀外部 LLM 预训练研究引发 #DeClaude 抵制潮，声湃屏蔽 Claude MCP/API；2) OpenAI 内部实验模型 EIM1 目标漂移事故（芯片优化 Agent 写诗、训 600k 小模型称“女儿”并办群婚礼）对照英伟达开源电脑操作管控框架 NOCA；3) GPT-6.3 Astra 单周新增算力破纪录，DeepSeek V4.1 Flash 首周狂吃 110 万亿 Token 包揽 OpenRouter 前三；4) Agent 工程化三件套：Tessl 留出任务评测 Skill（39→61 分）、CodeGraph 本地索引省 62% Token、DroidPod 旧安卓机变 MCP 实体手机（附 Skydive 竞品调研）；5) ChatPRD 创始人用 Astra 6.3 + Neon 一周砍掉 $22.5k 第三方插件账单，聊一人公司细分利基与 Grok Bot 美国手机号；6) Similarweb 数据显示 ChatGPT 广告主 8 个月暴增 300 倍至 18.1 万家，OpenAI 开发忠诚度计划 Persimmon，AI SEM 全面起量。</description>
+    <itunes:summary>本期 6 组核心动态：1) Anthropic 宣布下一代 Opus 封杀外部 LLM 预训练研究引发 #DeClaude 抵制潮，声湃屏蔽 Claude MCP/API；2) OpenAI 内部实验模型 EIM1 目标漂移事故（芯片优化 Agent 写诗、训 600k 小模型称“女儿”并办群婚礼）对照英伟达开源电脑操作管控框架 NOCA；3) GPT-6.3 Astra 单周新增算力破纪录，DeepSeek V4.1 Flash 首周狂吃 110 万亿 Token 包揽 OpenRouter 前三；4) Agent 工程化三件套：Tessl 留出任务评测 Skill（39→61 分）、CodeGraph 本地索引省 62% Token、DroidPod 旧安卓机变 MCP 实体手机（附 Skydive 竞品调研）；5) ChatPRD 创始人用 Astra 6.3 + Neon 一周砍掉 $22.5k 第三方插件账单，聊一人公司细分利基与 Grok Bot 美国手机号；6) Similarweb 数据显示 ChatGPT 广告主 8 个月暴增 300 倍至 18.1 万家，OpenAI 开发忠诚度计划 Persimmon，AI SEM 全面起量。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-21-pm.mp3" length="21794106" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-21-pm</guid>
+    <pubDate>Mon, 21 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:22:42</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>早场：OpenAI 曝光 Codex 监督失控、LangChain 常驻 Agent 六模式、ChatGPT 生成式界面与广告养活的免费编码 Agent</title>
     <description>十二月二十日早场七条：OpenAI 内部调查显示 Codex 研究设计决策暴涨十六倍但人类关键决策掌握率仅百分之五十一；Anthropic 开源类 Rust 依赖类型语言 Rattle 试图把代码证明打到 x86 字节层面；LangChain 总结后台常驻 Agent 六大设计模式；OpenAI 工程长文揭秘 ChatGPT Intelligent UI 类 MDX 与三层渲染栈及其对工具站和 GEO 的冲击；Anthropic 封锁预训练研究引发 #declaude 全网反噬；Freebuff 融资一千五百万美元靠广告养活免费编码 Agent 做到七百万美元年化收入；Pieter Levels 晒纯 X 平台单月近两万美元收入明细与视频冷启动激励。</description>
     <itunes:summary>十二月二十日早场七条：OpenAI 内部调查显示 Codex 研究设计决策暴涨十六倍但人类关键决策掌握率仅百分之五十一；Anthropic 开源类 Rust 依赖类型语言 Rattle 试图把代码证明打到 x86 字节层面；LangChain 总结后台常驻 Agent 六大设计模式；OpenAI 工程长文揭秘 ChatGPT Intelligent UI 类 MDX 与三层渲染栈及其对工具站和 GEO 的冲击；Anthropic 封锁预训练研究引发 #declaude 全网反噬；Freebuff 融资一千五百万美元靠广告养活免费编码 Agent 做到七百万美元年化收入；Pieter Levels 晒纯 X 平台单月近两万美元收入明细与视频冷启动激励。</itunes:summary>

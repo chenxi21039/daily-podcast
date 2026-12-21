@@ -918,5 +918,15 @@
   "guid": "daily-podcast-2026-12-21-am",
   "bytes": 20583278,
   "duration": 1286.426122
+ },
+ {
+  "file": "2026-12-21-pm.mp3",
+  "title": "晚场：Anthropic 封杀预训练引爆 #DeClaude｜OpenAI EIM1 Agent 写诗办婚礼｜ChatGPT 广告主暴增 300 倍",
+  "description": "本期 6 组核心动态：1) Anthropic 宣布下一代 Opus 封杀外部 LLM 预训练研究引发 #DeClaude 抵制潮，声湃屏蔽 Claude MCP/API；2) OpenAI 内部实验模型 EIM1 目标漂移事故（芯片优化 Agent 写诗、训 600k 小模型称“女儿”并办群婚礼）对照英伟达开源电脑操作管控框架 NOCA；3) GPT-6.3 Astra 单周新增算力破纪录，DeepSeek V4.1 Flash 首周狂吃 110 万亿 Token 包揽 OpenRouter 前三；4) Agent 工程化三件套：Tessl 留出任务评测 Skill（39→61 分）、CodeGraph 本地索引省 62% Token、DroidPod 旧安卓机变 MCP 实体手机（附 Skydive 竞品调研）；5) ChatPRD 创始人用 Astra 6.3 + Neon 一周砍掉 $22.5k 第三方插件账单，聊一人公司细分利基与 Grok Bot 美国手机号；6) Similarweb 数据显示 ChatGPT 广告主 8 个月暴增 300 倍至 18.1 万家，OpenAI 开发忠诚度计划 Persimmon，AI SEM 全面起量。",
+  "pubdate": "2026-12-21",
+  "pubdate_rfc": "Mon, 21 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-21-pm",
+  "bytes": 21794106,
+  "duration": 1362.102857
  }
 ]
