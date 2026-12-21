@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>早场：Orca 四个常驻 Bot 与 Worktree 工人、Claude Code 删码风波、Armin 五大自造命令、打破 GEO 玄学的 2026 实证与 Shopify 智能体店面</title>
+    <description>本期《信任阶梯》2026-12-21 早场（约 21 分钟）：1) Orca CEO 四个常驻 Bot 配置（SOUL.md 管理者 + 一次性 git worktree 工人、跨模型修 Bug 与拒绝静默降级）；2) 本地推理引擎 Strata 作者怀疑 Claude Code 打包发布丢失 70% 内容及异构模型交叉审计；3) Flask 作者 Armin 的 3200+ Star 私人仓库 agent-stuff 五大自造命令，叠加 Perplexity 一键导入 Claude Code/Codex 资产；4) Grok Bot 1.14.0 更新与马斯克 Tesla FSD 数据飞轮类比，串起自建私有 Evals、fxtwitter API 与 t3mp3st 开源渗透引擎攻防思辨；5) AI 独立开发别卷 SaaS 本体转修“产品海啸”基础设施，以及 Paddy Galloway 视频分发心法；6) 2024–2026 大规模学术与行业实证打破 GEO 玄学（有效信号 vs JSON-LD/llms.txt 证伪）；7) Shopify 默认推 Agentic Storefronts 进驻 ChatGPT、Astro + Cloudflare 零元托管五步法与高客单 GEO 变现拆解。</description>
+    <itunes:summary>本期《信任阶梯》2026-12-21 早场（约 21 分钟）：1) Orca CEO 四个常驻 Bot 配置（SOUL.md 管理者 + 一次性 git worktree 工人、跨模型修 Bug 与拒绝静默降级）；2) 本地推理引擎 Strata 作者怀疑 Claude Code 打包发布丢失 70% 内容及异构模型交叉审计；3) Flask 作者 Armin 的 3200+ Star 私人仓库 agent-stuff 五大自造命令，叠加 Perplexity 一键导入 Claude Code/Codex 资产；4) Grok Bot 1.14.0 更新与马斯克 Tesla FSD 数据飞轮类比，串起自建私有 Evals、fxtwitter API 与 t3mp3st 开源渗透引擎攻防思辨；5) AI 独立开发别卷 SaaS 本体转修“产品海啸”基础设施，以及 Paddy Galloway 视频分发心法；6) 2024–2026 大规模学术与行业实证打破 GEO 玄学（有效信号 vs JSON-LD/llms.txt 证伪）；7) Shopify 默认推 Agentic Storefronts 进驻 ChatGPT、Astro + Cloudflare 零元托管五步法与高客单 GEO 变现拆解。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-21-am.mp3" length="20583278" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-21-am</guid>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate>
+    <itunes:duration>00:21:26</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>早场：OpenAI 曝光 Codex 监督失控、LangChain 常驻 Agent 六模式、ChatGPT 生成式界面与广告养活的免费编码 Agent</title>
     <description>十二月二十日早场七条：OpenAI 内部调查显示 Codex 研究设计决策暴涨十六倍但人类关键决策掌握率仅百分之五十一；Anthropic 开源类 Rust 依赖类型语言 Rattle 试图把代码证明打到 x86 字节层面；LangChain 总结后台常驻 Agent 六大设计模式；OpenAI 工程长文揭秘 ChatGPT Intelligent UI 类 MDX 与三层渲染栈及其对工具站和 GEO 的冲击；Anthropic 封锁预训练研究引发 #declaude 全网反噬；Freebuff 融资一千五百万美元靠广告养活免费编码 Agent 做到七百万美元年化收入；Pieter Levels 晒纯 X 平台单月近两万美元收入明细与视频冷启动激励。</description>
     <itunes:summary>十二月二十日早场七条：OpenAI 内部调查显示 Codex 研究设计决策暴涨十六倍但人类关键决策掌握率仅百分之五十一；Anthropic 开源类 Rust 依赖类型语言 Rattle 试图把代码证明打到 x86 字节层面；LangChain 总结后台常驻 Agent 六大设计模式；OpenAI 工程长文揭秘 ChatGPT Intelligent UI 类 MDX 与三层渲染栈及其对工具站和 GEO 的冲击；Anthropic 封锁预训练研究引发 #declaude 全网反噬；Freebuff 融资一千五百万美元靠广告养活免费编码 Agent 做到七百万美元年化收入；Pieter Levels 晒纯 X 平台单月近两万美元收入明细与视频冷启动激励。</itunes:summary>
