@@ -938,5 +938,15 @@
   "guid": "daily-podcast-2026-12-22-am",
   "bytes": 25250629,
   "duration": 1578.13551
+ },
+ {
+  "file": "2026-12-22-pm.mp3",
+  "title": "晚场：Kimi K3.2 Flash 叫板 DeepSeek｜Anthropic 14 天限速与 51% 研发自动化罗生门｜Opus 5.6 实战与蜂群加速｜声湃晒数据屏蔽 Claude",
+  "description": "2026年12月22日晚场《信任阶梯》（29分38秒）：1) 月之暗面发布 Kimi K3.2 Flash（1M 上下文+原生图视，同价贴脸 DeepSeek V4.1 Flash 并适配国产芯片）；2) Anthropic 14 天 AI 自我改进限速实验、内部 51% AL4 研发自动化与 Axios/FT 内部罗生门；3) Addy Osmani《Getting the most out of Opus 5.6》同题实测指南与 Replit 多智能体蜂群 Swarms 提速 45 倍；4) Claude Code 创始人 Boris Cherny 谈「软件奇点」与 Gumroad「只招游戏设计师」宣言；5) OpenAI Skydive 跨应用操作实测与 MiniMax 联手四家国产 EDA 进军芯片设计智能体；6) 声湃晒后台日志（99.2% 美国机房爬虫 vs 全年仅 1 次 Claude-User）屏蔽 Claude 与全球 #DeClaude 抵制潮对 SEO/GEO 的启示。",
+  "pubdate": "2026-12-22",
+  "pubdate_rfc": "Tue, 22 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-22-pm",
+  "bytes": 28452614,
+  "duration": 1778.259592
  }
 ]
