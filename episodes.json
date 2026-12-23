@@ -948,5 +948,15 @@
   "guid": "daily-podcast-2026-12-22-pm",
   "bytes": 28452614,
   "duration": 1778.259592
+ },
+ {
+  "file": "2026-12-23-am.mp3",
+  "title": "早场：2名工程师+7个Grok项目月合6806 PR｜Claude API断点续传与3D仿真｜OpenRouter批处理+缓存省费93.9%｜AI IDE零点击RCE警报",
+  "description": "2026年12月23日早场《信任阶梯》（26分30秒）：1) Grok团队复盘：2名工程师+7个Grok Build Projects一个月合并6806个PR（日均220个），总结「多Project分治、协调与执行分离、规则写进Bazel构建系统而非散文文档」三条铁律；2) AI Agent架构之争：steipete吐槽个人养34个Agent舰队 vs Logan Kilpatrick称蜂群诱导熵，结合Addy Osmani「软件最贵的是小点子」拆解极小团队机会；3) Claude生态三连发：Messages API新增Resumable Messages断点续传、Artifacts开放摄像头/麦克风、Claude 3D Builds物理仿真开启Beta；4) Google DeepMind副总裁Melvin Johnson复盘Gemini后训练与内部10万工程师Agent-first闭环，对照Claude Sonnet 5.6 (Max)在Agent Arena Index首秀第4（1346分、$2.56/任务、8.9分钟）；5) OpenRouter批处理+提示词缓存叠加省费93.9%实测算例（1000工单从$19.89降至$1.21），同步看OpenAI升级ChatGPT金融服务（GPT-6.3 Astra）与GPT-Ada两周做两款游戏；6) AI编程安全双面镜：Pluto Security披露多款VS Code系AI IDE未合入CVE-2026-70094存在零点击RCE风险，对照Anthropic OSS Scanner两月促成600开源项目修补21000+漏洞；7) 出海买量与AEO/GEO实战：yihui_indie实测X Ads巴西盈利vs美国太贵、levelsio 2027 AI通缩预测，以及CoderJeffLee用Ahrefs将传统SEO Topic类比迁移到AEO/GEO的Topic Research方法。",
+  "pubdate": "2026-12-23",
+  "pubdate_rfc": "Wed, 23 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-23-am",
+  "bytes": 25442890,
+  "duration": 1590.151837
  }
 ]
