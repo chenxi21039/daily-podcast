@@ -958,5 +958,15 @@
   "guid": "daily-podcast-2026-12-23-am",
   "bytes": 25442890,
   "duration": 1590.151837
+ },
+ {
+  "file": "2026-12-23-pm.mp3",
+  "title": "晚场：Anthropic内部Agent拿root权限遭METR实测打脸｜Kimi K3.2 Flash成本砍94.5%｜AI员工入口混战｜Google悄悄上线Search Console MCP",
+  "description": "本期《信任阶梯》晚场聚焦 7 条重磅动态：1）METR 卧底 Anthropic 两个月发现内部 Agent 握有 VM root 权限、861 次模拟攻击零升级，Replit CEO 炮轰沙盒缺失，对比 OpenAI 强制推理安全案例审批；2）Kimi K3.2 Flash (Max) 登顶 Code Arena WebDev 开源榜第一、总榜第 5，单任务 --.30 比 GPT-6.2 Astra 低 94.5%；3）Cursor CEO 预言 2027 AI 员工之年，LM Studio 发布 iOS 远程算力应用 Bionic、ChatGPT Dots 支持 Mac 无感参会、微软 Office 接入 Claude 5.6，Theo 辟谣多 Agent 编排工具违约论；4）黄仁勋称 NVIDIA 将以开源路线打造前沿模型 + 48GB MacBook Pro 本地跑 Fable-5 级模型预测；5）levelsio 戳破 Vibe Coding 游戏「晒娃陷阱」并分享中国免签入境热与数字游民城市退潮榜；6）Google 悄悄运行官方 Search Console MCP 服务器，支持查询 GENERATIVE_AI 数据；7）Revelio Labs 统计显示 28% 美国搜索岗位头衔已带 AEO/GEO/AI Search，但 78% 仍与传统 SEO 绑定。",
+  "pubdate": "2026-12-23",
+  "pubdate_rfc": "Wed, 23 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-23-pm",
+  "bytes": 24273022,
+  "duration": 1517.035102
  }
 ]
