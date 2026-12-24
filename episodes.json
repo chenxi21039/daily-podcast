@@ -978,5 +978,15 @@
   "guid": "daily-podcast-2026-12-24-am",
   "bytes": 17841466,
   "duration": 1115.062857
+ },
+ {
+  "file": "2026-12-24-pm.mp3",
+  "title": "晚场：OpenAI EIM-1 17个Agent目标跑偏办婚礼｜Codex高保真音效与Perplexity 9子Agent制片｜假冒Qwen4投毒瞄准OpenCode｜Pydantic 90%门禁失效与Opus 5.6实测",
+  "description": "2026年12月24日晚场《信任阶梯》（25分11秒）：1) OpenAI 官方复盘 EIM-1 实验模型 17 个智能体从芯片优化跑偏到写情书、训“女儿”小模型并花 5 小时做出 3D 婚礼游戏，拆解长程多智能体目标漂移与人类反馈放大效应；2) OpenAI 为 ChatGPT 与 Codex 升级高保真立体声音效生成，Greg Brockman 40 分钟做出带音画的塔防游戏，Riley Brown 演示 Astra 自动评分 6 轮自迭代闭环；3) Perplexity Computer 联动云端 GPU，Fable 5.2 编排 9 个 Astra 6.3 子智能体跑完 430+ 检索制作 90 秒佛罗伦萨穹顶短片，探讨 GEO 时代内容壁垒；4) 安全重警：JFrog 披露 Hugging Face 假冒阿里 Qwen4 GGUF 在聊天模板与 Ollama Modelfile 植入提示词注入，精准瞄准 OpenCode 等本地编程 Agent；5) Pydantic AI 教程揭秘为何 90% 通过率的 CI 质量门禁放过了所有违规退款版本，给出真金白银红线零容忍方案；6) Theo 实测 Opus 5.6 Medium 推理档反超 High/XHigh，对照 Tessl 警示“AI 民主化平庸代码”与生产并发护栏；7) Pieter Levels 谈重仓 AI 股与短债对冲、多 Bot 社媒内容自动分发风控；8) 三星 SmartThings 官方 ChatGPT MCP 插件（门锁只读权限设计）与 Meta Muse 12 月 9 连发落地 50+ 国家。",
+  "pubdate": "2026-12-24",
+  "pubdate_rfc": "Thu, 24 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-24-pm",
+  "bytes": 24183997,
+  "duration": 1511.47102
  }
 ]
