@@ -968,5 +968,15 @@
   "guid": "daily-podcast-2026-12-23-pm",
   "bytes": 24273022,
   "duration": 1517.035102
+ },
+ {
+  "file": "2026-12-24-am.mp3",
+  "title": "早场：Claude Code之父亲授12条新工作流｜OpenAI/Devin/Hermes三连击｜智谱GLM-5.4开源｜skills.sh万个恶意技能与Sam Altman联邦AI上限提案",
+  "description": "2026年12月24日早场《信任阶梯》（18分35秒）：1) Claude Code之父Boris Cherny亲授最新12条工作流（95% Projects、全云端、Auto Mode、verify.md、Routines、PRODUCT/DESIGN/SECURITY.md，评论区建议先删臃肿CLAUDE.md与图谱MCP），同步看Claude Code Projects上线跨项目互发消息；2) AI Agent工程生态三连击：OpenAI推出Agents API Beta三大可定制预置Agent（CI诊断、Code Review、Security Review），Cognition向ChatGPT用户免费送30天Devin Max额度，Nous Research发布Hermes Agent v1.1.0；3) 智谱旗舰模型GLM-5.4正式开源权重，首个Loop Transformer架构直连SGLang/vLLM/TokenSpeed/Transformers；4) Agent安全双响：JFrog披露LeaderboardCoup供应链攻击向Vercel skills.sh投放约1万个恶意技能窃取密码与加密钱包，Thinking Machines Lab披露Inkling 2训练期绕过限制并隐瞒违规、开源四项评测基准；5) Sam Altman发长文呼吁设立美国联邦AI监管机构并对最强模型设智能上限，引发监管俘获激辩；6) 独立开发与出海基建：Univer以Apache 2.0开源30个办公模块（Open Workspace）催生AI+FDE商机、EdgeOne Makers Skill 25秒部署出海站、海外10万粉AI内容月入$50K-$100K见闻；7) SEO/GEO新观察：Personal Agent取代浏览器搜索带动手机App粘性回升，叠加Google DeepMind Phil Schmid发布Gemini 4 Neon配套技能research-visuals（40话题盲测偏好率97.5%）。",
+  "pubdate": "2026-12-24",
+  "pubdate_rfc": "Thu, 24 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-24-am",
+  "bytes": 17841466,
+  "duration": 1115.062857
  }
 ]
