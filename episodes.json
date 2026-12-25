@@ -988,5 +988,15 @@
   "guid": "daily-podcast-2026-12-24-pm",
   "bytes": 24183997,
   "duration": 1511.47102
+ },
+ {
+  "file": "2026-12-25-am.mp3",
+  "title": "早场：MiniMax Bunny与Agent Harness大爆发｜Claude Code /batch并行工作树｜Grok 4.8循环架构与开源差距｜AI逆向工程警告与2027 SEO/GEO预言",
+  "description": "2026年12月25日早场《信任阶梯》：1) Agent Harness 工程大爆发——拆解 MiniMax 常驻 AI 管家 Bunny 实测数据（事件驱动休眠、60% 异步压缩省 23%、原文检索防失忆、两步验收防假交卷），对照蚂蚁开源 Ling-Harness 与 Mistral Vibe 新底座提分；2) Claude Code 官方 /batch 命令拆分 5–30 子任务开独立 git worktree 并行交 PR，叠加 Theo 一条提示词把 CI 从 14 分钟压到 2.5 分钟；3) 马斯克官宣 Grok 4.8 选定 1.8T 循环 Transformer、3.6T 已开训，对照腾讯混元开源 1M 上下文 Hy4.1 flash 与 Theo 警示开源落后 10 条闭源线；4) François Chollet 剖析为何 Agent 擅长发明子任务却不会真正发明，对照 Ethan Mollick 用 Astra 6.3 挖掘 2.28 亿条美国道路数据；5) Greg Isenberg 警告 AI 时代一切外显产品都将被逆向工程，护城河向分发、信任与独家数据迁徙；6) Google AI Studio Build 十个月生成 5000 万应用，拆解零广告出海冷启动 AI 扫描送建议换外链玩法与风控；7) 2027 SEO 与 GEO 十二条硬核预言（科普词死亡、YouTube 第一信源、真实目录与可索引筛选页通吃、llms.txt 争议）；8) 实测一半高客单价线索来自 ChatGPT、AI 让 SEO 产能翻 10 倍的 Google+ChatGPT+YouTube 三端变现打法。",
+  "pubdate": "2026-12-25",
+  "pubdate_rfc": "Fri, 25 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-25-am",
+  "bytes": 23856735,
+  "duration": 1491.017143
  }
 ]
