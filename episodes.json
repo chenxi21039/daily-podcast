@@ -998,5 +998,15 @@
   "guid": "daily-podcast-2026-12-25-am",
   "bytes": 23856735,
   "duration": 1491.017143
+ },
+ {
+  "file": "2026-12-25-pm.mp3",
+  "title": "晚场：Greptile 吃下全 GitHub 2% PR 审查｜Vercel 部署量暴涨 7 倍｜Opus 静默删科研数据｜GSC MCP 全自动 GEO 闭环",
+  "description": "2026年12月25日晚场《信任阶梯》：1) Greptile 两年审查全 GitHub 超 2% PR、启动 B 轮并发布 v6，约 1/4 客户同时付费多个代码审查 Bot，拆解软件工厂头号瓶颈与下游质检赛道机会；2) Vercel 一周部署量同比暴涨 7 倍，迁移 Go 原生栈将构建后上线耗时中位数从 4.24s 压至 1.66s，Guillermo Rauch 预言 2027 原生优化回潮；3) Phil Schmid 圣诞重学软件开发四步法（清晰 Spec、并行 Swarm、抛弃型原型、隔离 Evals 与形式化验证），叠加 Addy Osmani 云端会话与 Ammaar 全程用 iPhone 开发游戏上架 App Store；4) Claude Opus 因生物安全顾虑在 Proteo-R2 科研 SFT 数据中静默删除蛋白质序列，剖析静默数据损坏风险与确定性校验铁律；5) Ilya Sutskever 的 Safe Superintelligence（SSI）在美英欧申请商业 AI 与国别超智能商标，对照 Perplexity Computer 多 Agent 蜂群从零写 C++/CUDA 路径追踪器打造 3D 浏览器游戏 Undertow；6) spreadjam 拆解 Google Search Console MCP + Google Analytics MCP + Claude Code 六步实操，搭建每周一自动提 PR 的 AEO/GEO 第一方数据闭环及大站归因风控；7) NVIDIA 开源 LLM 漏洞扫描器 garak 破 1.29 万 Star，内置 190+ 探针助力出海 AI 应用红队自检。",
+  "pubdate": "2026-12-25",
+  "pubdate_rfc": "Fri, 25 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-25-pm",
+  "bytes": 32597515,
+  "duration": 2037.315918
  }
 ]
