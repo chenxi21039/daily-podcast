@@ -1018,5 +1018,15 @@
   "guid": "daily-podcast-2026-12-26-am",
   "bytes": 19838475,
   "duration": 1239.875918
+ },
+ {
+  "file": "2026-12-26-pm.mp3",
+  "title": "晚场：Addy Osmani 交付大任务 12 条心法｜Mistral 改 Harness 暴涨 11 分｜Perplexity 破万亿 Token 与法务哨兵｜AI 8 小时盲抄开源软件与 GSC MCP 下线反转",
+  "description": "2026年12月26日晚场《信任阶梯》：1) Anthropic 工程师 Addy Osmani 发布两万字长文《How to hand Claude Code bigger work》，拆解从修小 Bug 升级到交付完整大任务的 12 条工程实战心法（启动验证 Skill、问题升维、开工前反向采访、隔离 Subagent 证伪、Stop Hook 兜底、云端长跑与事前定 Review 边界）；2) Mistral 仅升级 Vibe Harness、模型权重未动，让 Mistral 5 Nano 在编码智能体基准暴涨 11 分（31→42）且单任务成本仅 $0.42，并探讨固化 Harness 对大小模型的不同影响；3) Perplexity for Engineering 上线一周 Mac App + CLI 消耗破 1 万亿 Token，拆解其常驻后台 Legal Teammate 对比 Slack 与 Google Drive 方案跳过法务审批卡点的组织级落地；4) T3 Code 0.1.18 发布（2,300+ 改动、Claude 内存瘦身、后台托盘、1Password /secret 集成）与开源本地跨工具记忆 Superaligned 的作用域与安全边界；5) 腾讯开源办公与电脑操作模型 Hy4.1 Flash（220B/12B 激活、1M 上下文、OSWorld 2.1 74.9%、单任务约 5 美分）；6) ProgramBench Pro 实测 AI 智能体无源码 8 小时盲克隆 37 款开源软件（Claude Sonnet 5.5 达 69%），结合 Riley Brown 观点探讨独立开发者出海的分发与内容护城河；7) 紧急排雷：John Mueller 确认 Google Search Console 非官方 MCP 将下线，改用官方 API 的 scope: generativeAi 参数拉取 AI Overviews / AI Mode 真实点击与 CTR；8) 微软 AI CEO Mustafa Suleyman 预警实验室 10x/100x 算力储备与开源 3–6 个月追赶下的安全底线。",
+  "pubdate": "2026-12-26",
+  "pubdate_rfc": "Sat, 26 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-26-pm",
+  "bytes": 18913950,
+  "duration": 1182.093061
  }
 ]
