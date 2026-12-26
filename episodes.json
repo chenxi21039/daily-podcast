@@ -1008,5 +1008,15 @@
   "guid": "daily-podcast-2026-12-25-pm",
   "bytes": 32597515,
   "duration": 2037.315918
+ },
+ {
+  "file": "2026-12-26-am.mp3",
+  "title": "早场：Claude Dreams 跨会话记忆整理｜yetone 开源 244 万行 Alma｜视频喂 Agent 撞上卖 Skill 月入六千刀｜MCP 变现与 GSC 长尾正则 GEO",
+  "description": "2026年12月26日早场《信任阶梯》：1) Claude Platform 推出 Dreams 跨会话记忆整理，后台读取 1 至 100 个历史会话非破坏性合并去重、替换过时事实；2) 国内独立开发者 yetone 以 MIT 协议全端开源 Alma（244 万行代码、Go 原生桌面端甩掉 Electron、500+ 篇事故复盘变长期资产），对照 EZindie 第 171 期 Enjoy 上线 3 个月近 1 万美元 MRR；3) Riley Brown 弃写 SKILL.md 改录 Loom 视频喂 Agent，正面碰撞中国独立开发者 Skillry 卖 Markdown Skills 4 个月做到 6,085 美元 MRR；4) 拆解 6 个经支付验证的独立小工具（CreativeClaw 借 MCP 目录零广告月入 35 万美元、Postiz 靠 CLI+MCP 冲至 56.7 万美元 MRR）与 Aura 一句提示做落地页月入 5 万美元，叠加圣诞发 Reddit r/iosapps 撞上 Rule 5 与 300 Karma 门槛的出海冷启动教训；5) Cathie Wood 剖析 AI 杰文斯悖论（OpenAI 年化收入从 200 亿飙至 700 亿美元超 Anthropic 650 亿）与马斯克揭秘 SpaceX 22 万块 GB300 自研 C/C++ 栈 20 天训完 3.6T 循环模型；6) Google Search Console 正则筛 7–8 词自然语言提问与 Generative AI 报告挖 GEO 机会，结合 AutoDM 竞品对比页 SEO 获客完胜 Meta 广告实操；7) Obsidian + Claude Code 7 个免费开源插件（总计近 4 万 Star）打造 Karpathy 式 LLM-Wiki 第二大脑。",
+  "pubdate": "2026-12-26",
+  "pubdate_rfc": "Sat, 26 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-26-am",
+  "bytes": 19838475,
+  "duration": 1239.875918
  }
 ]
