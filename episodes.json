@@ -1048,5 +1048,15 @@
   "guid": "daily-podcast-2026-12-27-pm",
   "bytes": 24885332,
   "duration": 1555.30449
+ },
+ {
+  "file": "2026-12-28-am.mp3",
+  "title": "早场：Claude Code 新增 /loop 自己照看分支和 PR｜斯坦福等研究：通用编码 Agent 在多数非编码任务上不输专用 Agent｜Greg Isenberg 的八座 Agent 工厂｜Google AI Studio 将支持从任意编码 Agent 免费部署｜Marc Lou 公布 TrustMRR 572 家创业公司收入增长｜LocalFalcon：地图前排不等于会被 AI 推荐｜The SEO Works：AI 功能约占谷歌点击一成",
+  "description": "2026年12月28日早场《信任阶梯》：1) Claude Code 新增 /loop 命令：给间隔即成为会话内定时任务，不给间隔由 Claude 在 1 分钟到 1 小时之间自选节奏，裸命令运行内置维护提示词，继续未完成工作、照看当前分支 PR、做清理，可用 .claude/loop.md 换成团队规则，循环随会话存在、30 天后过期；2) 斯坦福、IBM 与杜克大学研究：同一模型下 Codex 与 17 个专用 Agent 在 20 个非编码基准对比，Codex 5 项明显更好、3 项明显更差、12 项大致持平，专用 Agent 在 14 项上成本更高，建议先用通用编码 Agent；3) Greg Isenberg 的八座 Agent 工厂共用一条流水线：三个 Agent 分工，评审打分，3 分及以下退回重做，4 分或 5 分交本人审批，人工修改变成规则，覆盖内容、软件、广告、点子、研究、销售、客服和生成新 Agent；4) Google 的 Logan Kilpatrick 预告，很快可从 Antigravity、Codex、Claude Code、Open Code 等任意编码 Agent 免费部署到 Google AI Studio，目前早期测试；5) Marc Lou 公布 TrustMRR 572 家创业公司年度收入中位数增长：整体 +2.4%，297 家增长、274 家下滑，1 千到 1 万美元一档下降 5.6%；6) LocalFalcon 发现 Google 地图前 20 名中 64.6% 的商家未被 ChatGPT、Gemini、AI Overviews、AI Mode 任何一个推荐，评论数、评分、是否有网站、类目数量与第三方平台信息一致性均与被推荐比例相关；7) The SEO Works 统计 103 个网站 6 个月 Search Console 数据，AI Overviews 和 AI Mode 约占谷歌点击一成，92 个网站仍有超 80% 点击来自普通蓝链，内容页 AI 点击率中位数最低为 1.05%。",
+  "pubdate": "2026-12-28",
+  "pubdate_rfc": "Mon, 28 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-28-am",
+  "bytes": 25537767,
+  "duration": 1596.081633
  }
 ]
