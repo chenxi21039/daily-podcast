@@ -1058,5 +1058,15 @@
   "guid": "daily-podcast-2026-12-28-am",
   "bytes": 25537767,
   "duration": 1596.081633
+ },
+ {
+  "file": "2026-12-28-pm.mp3",
+  "title": "晚场：yan5xu 的 Agent 运行环境实践：22 天 830 台云端一次性实例只花 21 美元｜王巍谈中大型 AI 项目工程治理：决策漂移、对抗式 review 与测试减法｜Google 官方开源 google/skills 技能库｜Bending Spoons 用约 20 人运营 Evernote，levelsio 谈精简团队｜独立开发者 tinyfool 用 AI 给自己的 App 拍广告｜Google 测试 AI 搜索广告 Intentional Discovery",
+  "description": "2026年12月28日晚场《信任阶梯》：1) 开发者 yan5xu 分享 Agent 运行环境的演进：从本地单机、本地多虚拟机，到把常驻 Harness 部署到云端并与电脑解耦，重度研发在 22 天里按需拉起 830 台云端一次性实例，最高 15 台并发，总算力账单 21 美元；2) 王巍《中大型 AI 项目工程治理》下篇：用事前定义和范围约束避免决策漂移，夜间让 Agent 巡检规格文档并维护文件映射，对抗式 review 设 2 到 4 轮预算，产品代码与测试代码行数比控制在 1:1.2 到 1:1.5；3) Google 官方开源 google/skills，几百个面向 Google 技术和 Google Cloud 的 Agent 技能，支持 Claude Code、Codex 等，建议先装两三个；4) Pieter Levels 评论 Bending Spoons：Evernote 团队从约 350 人精简到约 20 人，速度至少快三倍，他认为这像独立开发者的运营方式，并指出收购有分发和网络效应的产品再精简运营；5) 独立开发者 tinyfool 用 AI 给自己的 App 拍广告，已做五集，视频生成额度将尽后改用 AI 生成漫画分镜、让 Codex 写代码实现动画、剪辑、字幕、音乐和音效；6) GoSailGlobal 介绍 Google 测试的 AI 搜索广告 Intentional Discovery：在 AI Overviews 和 AI Mode 回答中加入 Sponsored 区域，由 Gemini 解释产品为何适合你，瞄准尚未选定品牌的用户，而这正是 GEO 在争取的非品牌问题。",
+  "pubdate": "2026-12-28",
+  "pubdate_rfc": "Mon, 28 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-28-pm",
+  "bytes": 24827236,
+  "duration": 1551.673469
  }
 ]
