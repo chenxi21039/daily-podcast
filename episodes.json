@@ -1078,5 +1078,15 @@
   "guid": "daily-podcast-2026-12-29-am",
   "bytes": 23773143,
   "duration": 1485.792653
+ },
+ {
+  "file": "2026-12-29-pm.mp3",
+  "title": "晚场：SaaS 过剩时代坚持就是护城河｜Gumroad 让 AI 做账年省 20 万美元｜Mira Live 给 AI 配独立鼠标｜用编码 Agent 做游戏六步法｜评论区被机器人淹没｜AI 时代的做事逻辑与裁员",
+  "description": "2026年12月29日晚场《信任阶梯》：1) Shpigford 称 SaaS 极度拥挤、AI 制造软件过剩，levelsio 认为在多数人 30 天就放弃时长期坚持本身就是护城河；2) Gumroad 创始人 Sahil Lavingia：AI 负责公司会计、人类审核，一年省约 20 万美元；3) Zesee 解读 Mira Live 给 AI 单独配鼠标，讨论实时上下文中「操作连续、意图不连续」的难题；4) Hugging Face 的 VB 分享用编码 Agent 做游戏的六步工作流：先玩法、语音反馈、后素材；5) Ethan Mollick 用 Pangram 检测发现大号评论几乎全是机器人，对内容与 GEO 的启示；6) 歸藏、PandaTalk8 等谈 AI 时代的正反馈循环与裁员逻辑。",
+  "pubdate": "2026-12-29",
+  "pubdate_rfc": "Tue, 29 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-29-pm",
+  "bytes": 14818367,
+  "duration": 926.119184
  }
 ]
