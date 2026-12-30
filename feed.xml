@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>晚场：Agent 接管提示词｜60 个 Agent 输给 Claude Code｜记忆回归文件夹｜验证循环｜后台 Computer Use｜冷启动 14 天｜peanut 关户</title>
+    <description>2026年12月30日晚场《信任阶梯》：1) Theo 称 T3 Code 大多数提示词已由 Agent 发出、12 月处理超 1.5 千万亿 Token；2) 60 多个 Agent 的分析系统被 Claude Code 比下去，自建 Harness 是否拖后腿；3) Mem0《2026 AI 记忆现状报告》：纯文本搜索常胜向量检索；4) Warp 团队修 Coding Agent 验证循环三步法；5) Pi 作者开源不抢鼠标的后台 Computer Use，Antigravity 免费部署网站玩法；6) 冷启动 14 天清单与「复刻容易打磨难」；7) 出海收款工具 peanut 关户风波。</description>
+    <itunes:summary>2026年12月30日晚场《信任阶梯》：1) Theo 称 T3 Code 大多数提示词已由 Agent 发出、12 月处理超 1.5 千万亿 Token；2) 60 多个 Agent 的分析系统被 Claude Code 比下去，自建 Harness 是否拖后腿；3) Mem0《2026 AI 记忆现状报告》：纯文本搜索常胜向量检索；4) Warp 团队修 Coding Agent 验证循环三步法；5) Pi 作者开源不抢鼠标的后台 Computer Use，Antigravity 免费部署网站玩法；6) 冷启动 14 天清单与「复刻容易打磨难」；7) 出海收款工具 peanut 关户风波。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-30-pm.mp3" length="17842302" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-30-pm</guid>
+    <pubDate>Wed, 30 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:18:35</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>早场：Codex Cloud 可在 iPhone 上构建预览 iOS 应用｜Claude Desktop 设备检测模块 Umber Finch 引发信任风波｜Theo 与 Mistral 之争背后的 ACP 标准｜宝玉：Agent 剪视频应写代码而非点界面｜35 个微信群做成知识库｜开源硬件让海外 SIM 卡常驻收码</title>
     <description>2026年12月29日早场《信任阶梯》：1) OpenAI Codex Cloud 支持在 iPhone 上用对话构建 iPhone/iPad 应用并在聊天旁实时预览，无需 Xcode，Greg Brockman 用手机做出了自己的第一个 iOS 应用；2) Claude Desktop 被社区逆向出名为 Umber Finch 的设备检测模块（转述称 153 项系统查询、约 136 个字段，含硬件标识与代理检测），Addy Osmani 回应称是抓账号农场和转卖的测试、已关闭，并表示自己未参与且认为收集过度，OpenAI 的 Tibo 借势调侃并重置 Codex 额度；3) Theo 讲述 T3 Code 接入 ACP 后与 Mistral 的争执，ACP 正成为驱动编码 Agent 的事实标准，Riley Brown 用 t3code 统一调用多个 Agent 剪视频；4) 宝玉谈影视飓风用 MCP 操作 AE/Blender：Agent 剪视频应优先写代码，其次 MCP，最后才是界面操作；5) leaf_sanren 用微信 + Antigravity + Obsidian 把 35 个群、11.4 万条消息做成知识库，产出年终汇报和新人手册，附懒猫知识库技术选型；6) KOF97AI 分享 ESP32-C3 双 4G 模组开源方案，让海外实体 SIM 卡常驻在线收验证码。</description>
     <itunes:summary>2026年12月29日早场《信任阶梯》：1) OpenAI Codex Cloud 支持在 iPhone 上用对话构建 iPhone/iPad 应用并在聊天旁实时预览，无需 Xcode，Greg Brockman 用手机做出了自己的第一个 iOS 应用；2) Claude Desktop 被社区逆向出名为 Umber Finch 的设备检测模块（转述称 153 项系统查询、约 136 个字段，含硬件标识与代理检测），Addy Osmani 回应称是抓账号农场和转卖的测试、已关闭，并表示自己未参与且认为收集过度，OpenAI 的 Tibo 借势调侃并重置 Codex 额度；3) Theo 讲述 T3 Code 接入 ACP 后与 Mistral 的争执，ACP 正成为驱动编码 Agent 的事实标准，Riley Brown 用 t3code 统一调用多个 Agent 剪视频；4) 宝玉谈影视飓风用 MCP 操作 AE/Blender：Agent 剪视频应优先写代码，其次 MCP，最后才是界面操作；5) leaf_sanren 用微信 + Antigravity + Obsidian 把 35 个群、11.4 万条消息做成知识库，产出年终汇报和新人手册，附懒猫知识库技术选型；6) KOF97AI 分享 ESP32-C3 双 4G 模组开源方案，让海外实体 SIM 卡常驻在线收验证码。</itunes:summary>

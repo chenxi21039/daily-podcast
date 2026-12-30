@@ -1098,5 +1098,15 @@
   "guid": "daily-podcast-2026-12-30-am",
   "bytes": 18764738,
   "duration": 1172.767347
+ },
+ {
+  "file": "2026-12-30-pm.mp3",
+  "title": "晚场：Agent 接管提示词｜60 个 Agent 输给 Claude Code｜记忆回归文件夹｜验证循环｜后台 Computer Use｜冷启动 14 天｜peanut 关户",
+  "description": "2026年12月30日晚场《信任阶梯》：1) Theo 称 T3 Code 大多数提示词已由 Agent 发出、12 月处理超 1.5 千万亿 Token；2) 60 多个 Agent 的分析系统被 Claude Code 比下去，自建 Harness 是否拖后腿；3) Mem0《2026 AI 记忆现状报告》：纯文本搜索常胜向量检索；4) Warp 团队修 Coding Agent 验证循环三步法；5) Pi 作者开源不抢鼠标的后台 Computer Use，Antigravity 免费部署网站玩法；6) 冷启动 14 天清单与「复刻容易打磨难」；7) 出海收款工具 peanut 关户风波。",
+  "pubdate": "2026-12-30",
+  "pubdate_rfc": "Wed, 30 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-30-pm",
+  "bytes": 17842302,
+  "duration": 1115.115102
  }
 ]
