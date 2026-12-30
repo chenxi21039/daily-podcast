@@ -1088,5 +1088,15 @@
   "guid": "daily-podcast-2026-12-29-pm",
   "bytes": 14818367,
   "duration": 926.119184
+ },
+ {
+  "file": "2026-12-30-am.mp3",
+  "title": "早场：T3 Code 遭 App Store 审核卡脖子｜Manus 拆解 Agent 评估｜Paseo 与自举语言 Ichor｜Agent 自己付钱｜Gemini 4 代码被窃｜爆款反哺 ASO",
+  "description": "2026年12月30日早场《信任阶梯》：1) Theo 称 T3 Code 因描述提到 Claude 被苹果审核卡住，谈审核账号准备与渠道风险；2) Manus 官方详解跨任务模型评估：单一维度指标、Agent-as-a-Judge 与生产数据验证；3) 宝玉推荐多 Agent 编排项目 Paseo，yetone 用 AI 造出完全自举的编程语言 Ichor；4) AI Agent 的下一步是自己会付钱；5) 谷歌披露 Gemini 4 代码副本被窃，权重泄露传言待证；6) 爆款内容带动 App Store 关键词排名反弹，AI 剧情视频卖钢材；7) 苏莱曼的 2027 预测与开放模型阵营的反驳。",
+  "pubdate": "2026-12-30",
+  "pubdate_rfc": "Wed, 30 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-30-am",
+  "bytes": 18764738,
+  "duration": 1172.767347
  }
 ]
