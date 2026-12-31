@@ -1108,5 +1108,15 @@
   "guid": "daily-podcast-2026-12-30-pm",
   "bytes": 17842302,
   "duration": 1115.115102
+ },
+ {
+  "file": "2026-12-31-am.mp3",
+  "title": "早场：谷歌云开源 SpannerCG 代码图｜独立游戏开发者管理 419 个子 Agent｜宝玉放弃自动循环｜Claude 多账号与缓存预热｜Podwise 新手引导｜AI 监控云账单｜出海 B2B 站 SEO",
+  "description": "2026年12月31日早场《信任阶梯》：1) Google Cloud 开源供编码 Agent 使用的共享代码图 SpannerCG，官方与外部测试效果对比；2) 独立游戏开发者用个人订阅管理 419 个子 Agent 的经验；3) 宝玉放弃自动循环，偏好人在回路；4) Claude 支持连接多个 Google 账号；5) Claude Platform 缓存预热；6) Podwise 改造新用户引导，早期转化数据；7) 宝玉用 Codex 定时监控 Cloudflare 费用；8) 宁波泰格出海工业品网站的 SEO 与 GEO 布局。",
+  "pubdate": "2026-12-31",
+  "pubdate_rfc": "Thu, 31 Dec 2026 08:00:00 +0800",
+  "guid": "daily-podcast-2026-12-31-am",
+  "bytes": 23341809,
+  "duration": 1458.834286
  }
 ]
