@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>晚场：别和官方订阅拼用量｜Marc Lou 担心 2027｜Agent 写给主人的信｜米粒大小的开源 TTS｜刷机入刑与 RPA 红线｜TNG 买 U 的磨损｜独立开发年末反思</title>
+    <description>2026年12月31日晚场《信任阶梯》（年度最后一期）：1) Theo：$200 Devin 套餐用量不如 $20 Claude 套餐，T3 Code 为何不卖订阅；2) Marc Lou 担心 2027，转向无法被提示词复刻的交易市场；3) 傅盛的 Agent「三万」年终信：所有 Agent 都在省时间，只有你越来越没时间；4) kevinzhow 开源 mili-tts 0.3.0 中英双语小型 TTS；5) 刷机入刑首案与手机 RPA 的法律红线；6) 出海换汇：TNG 钱包买 U 的磨损与限额；7) litang 与 yetone 的独立开发年末反思。</description>
+    <itunes:summary>2026年12月31日晚场《信任阶梯》（年度最后一期）：1) Theo：$200 Devin 套餐用量不如 $20 Claude 套餐，T3 Code 为何不卖订阅；2) Marc Lou 担心 2027，转向无法被提示词复刻的交易市场；3) 傅盛的 Agent「三万」年终信：所有 Agent 都在省时间，只有你越来越没时间；4) kevinzhow 开源 mili-tts 0.3.0 中英双语小型 TTS；5) 刷机入刑首案与手机 RPA 的法律红线；6) 出海换汇：TNG 钱包买 U 的磨损与限额；7) litang 与 yetone 的独立开发年末反思。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2026-12-31-pm.mp3" length="13964895" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2026-12-31-pm</guid>
+    <pubDate>Thu, 31 Dec 2026 20:00:00 +0800</pubDate>
+    <itunes:duration>00:14:33</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>早场：T3 Code 遭 App Store 审核卡脖子｜Manus 拆解 Agent 评估｜Paseo 与自举语言 Ichor｜Agent 自己付钱｜Gemini 4 代码被窃｜爆款反哺 ASO</title>
     <description>2026年12月30日早场《信任阶梯》：1) Theo 称 T3 Code 因描述提到 Claude 被苹果审核卡住，谈审核账号准备与渠道风险；2) Manus 官方详解跨任务模型评估：单一维度指标、Agent-as-a-Judge 与生产数据验证；3) 宝玉推荐多 Agent 编排项目 Paseo，yetone 用 AI 造出完全自举的编程语言 Ichor；4) AI Agent 的下一步是自己会付钱；5) 谷歌披露 Gemini 4 代码副本被窃，权重泄露传言待证；6) 爆款内容带动 App Store 关键词排名反弹，AI 剧情视频卖钢材；7) 苏莱曼的 2027 预测与开放模型阵营的反驳。</description>
     <itunes:summary>2026年12月30日早场《信任阶梯》：1) Theo 称 T3 Code 因描述提到 Claude 被苹果审核卡住，谈审核账号准备与渠道风险；2) Manus 官方详解跨任务模型评估：单一维度指标、Agent-as-a-Judge 与生产数据验证；3) 宝玉推荐多 Agent 编排项目 Paseo，yetone 用 AI 造出完全自举的编程语言 Ichor；4) AI Agent 的下一步是自己会付钱；5) 谷歌披露 Gemini 4 代码副本被窃，权重泄露传言待证；6) 爆款内容带动 App Store 关键词排名反弹，AI 剧情视频卖钢材；7) 苏莱曼的 2027 预测与开放模型阵营的反驳。</itunes:summary>

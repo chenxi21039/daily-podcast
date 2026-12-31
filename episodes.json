@@ -1118,5 +1118,15 @@
   "guid": "daily-podcast-2026-12-31-am",
   "bytes": 23341809,
   "duration": 1458.834286
+ },
+ {
+  "file": "2026-12-31-pm.mp3",
+  "title": "晚场：别和官方订阅拼用量｜Marc Lou 担心 2027｜Agent 写给主人的信｜米粒大小的开源 TTS｜刷机入刑与 RPA 红线｜TNG 买 U 的磨损｜独立开发年末反思",
+  "description": "2026年12月31日晚场《信任阶梯》（年度最后一期）：1) Theo：$200 Devin 套餐用量不如 $20 Claude 套餐，T3 Code 为何不卖订阅；2) Marc Lou 担心 2027，转向无法被提示词复刻的交易市场；3) 傅盛的 Agent「三万」年终信：所有 Agent 都在省时间，只有你越来越没时间；4) kevinzhow 开源 mili-tts 0.3.0 中英双语小型 TTS；5) 刷机入刑首案与手机 RPA 的法律红线；6) 出海换汇：TNG 钱包买 U 的磨损与限额；7) litang 与 yetone 的独立开发年末反思。",
+  "pubdate": "2026-12-31",
+  "pubdate_rfc": "Thu, 31 Dec 2026 20:00:00 +0800",
+  "guid": "daily-podcast-2026-12-31-pm",
+  "bytes": 13964895,
+  "duration": 872.777143
  }
 ]
