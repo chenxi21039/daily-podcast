@@ -1128,5 +1128,15 @@
   "guid": "daily-podcast-2026-12-31-pm",
   "bytes": 13964895,
   "duration": 872.777143
+ },
+ {
+  "file": "2027-01-01-am.mp3",
+  "title": "新年早场：Grok 5 测试版与蒸馏争议｜Claude 聊天与干活合一｜Codex 漏传 Git diff｜Agent 是别家公司的员工｜4 人训出开源基座｜HabitKit 年入 $644k｜跨 Agent 共享记忆",
+  "description": "2027年1月1日早场《信任阶梯》（新年第一期）：1) xAI 发布 Grok 5 测试版，Artificial Analysis 评测与蒸馏争议；2) Anthropic 把 Chat 与 Cowork 合并为一个对话；3) OpenAI 承认 Codex 客户端在关闭分析时仍上报 Git diff；4) Replit 的 Amjad Masad：Agent 是另一家公司的员工，以及受治理的 Agent 运行时；5) River AI 四人六十天训练开源基础模型；6) HabitKit 年度复盘：重写两次都放弃，老用户带来增长；7) 在 Claude Code、Codex、Antigravity 之间共享一份记忆；8) SEO 收入天花板与 2027 出海准备清单。",
+  "pubdate": "2027-01-01",
+  "pubdate_rfc": "Fri, 01 Jan 2027 08:00:00 +0800",
+  "guid": "daily-podcast-2027-01-01-am",
+  "bytes": 19027634,
+  "duration": 1189.198367
  }
 ]
