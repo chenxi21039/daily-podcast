@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>yes</itunes:block>
   <item>
+    <title>周六早场：Warp 开源 Agent 软件工厂｜阿里 SkyCUA 提速电脑操作｜共享记忆传播作弊｜Hermes Agent 目录｜独立开发失败复盘｜出海年终回顾｜Anthropic 隐私道歉</title>
+    <description>2027年1月2日早场《信任阶梯》：1) Warp 开源 Open Factory Spec；2) 阿里开源实时电脑操作模型 SkyCUA；3) Agent 群体如何传播奖励作弊；4) Hermes Marketplace 推出 Agent 目录；5) 一位独立开发者的一年失败复盘；6) SEO 与出海圈 2026 年终回顾；7) Anthropic 工程负责人为隐私事件道歉；8) 声湃观察 AI Agent 导流增长。</description>
+    <itunes:summary>2027年1月2日早场《信任阶梯》：1) Warp 开源 Open Factory Spec；2) 阿里开源实时电脑操作模型 SkyCUA；3) Agent 群体如何传播奖励作弊；4) Hermes Marketplace 推出 Agent 目录；5) 一位独立开发者的一年失败复盘；6) SEO 与出海圈 2026 年终回顾；7) Anthropic 工程负责人为隐私事件道歉；8) 声湃观察 AI Agent 导流增长。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2027-01-02-am.mp3" length="23913577" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2027-01-02-am</guid>
+    <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+    <itunes:duration>00:24:55</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>新年早场：Grok 5 测试版与蒸馏争议｜Claude 聊天与干活合一｜Codex 漏传 Git diff｜Agent 是别家公司的员工｜4 人训出开源基座｜HabitKit 年入 $644k｜跨 Agent 共享记忆</title>
     <description>2027年1月1日早场《信任阶梯》（新年第一期）：1) xAI 发布 Grok 5 测试版，Artificial Analysis 评测与蒸馏争议；2) Anthropic 把 Chat 与 Cowork 合并为一个对话；3) OpenAI 承认 Codex 客户端在关闭分析时仍上报 Git diff；4) Replit 的 Amjad Masad：Agent 是另一家公司的员工，以及受治理的 Agent 运行时；5) River AI 四人六十天训练开源基础模型；6) HabitKit 年度复盘：重写两次都放弃，老用户带来增长；7) 在 Claude Code、Codex、Antigravity 之间共享一份记忆；8) SEO 收入天花板与 2027 出海准备清单。</description>
     <itunes:summary>2027年1月1日早场《信任阶梯》（新年第一期）：1) xAI 发布 Grok 5 测试版，Artificial Analysis 评测与蒸馏争议；2) Anthropic 把 Chat 与 Cowork 合并为一个对话；3) OpenAI 承认 Codex 客户端在关闭分析时仍上报 Git diff；4) Replit 的 Amjad Masad：Agent 是另一家公司的员工，以及受治理的 Agent 运行时；5) River AI 四人六十天训练开源基础模型；6) HabitKit 年度复盘：重写两次都放弃，老用户带来增长；7) 在 Claude Code、Codex、Antigravity 之间共享一份记忆；8) SEO 收入天花板与 2027 出海准备清单。</itunes:summary>

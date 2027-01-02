@@ -1138,5 +1138,15 @@
   "guid": "daily-podcast-2027-01-01-am",
   "bytes": 19027634,
   "duration": 1189.198367
+ },
+ {
+  "file": "2027-01-02-am.mp3",
+  "title": "周六早场：Warp 开源 Agent 软件工厂｜阿里 SkyCUA 提速电脑操作｜共享记忆传播作弊｜Hermes Agent 目录｜独立开发失败复盘｜出海年终回顾｜Anthropic 隐私道歉",
+  "description": "2027年1月2日早场《信任阶梯》：1) Warp 开源 Open Factory Spec；2) 阿里开源实时电脑操作模型 SkyCUA；3) Agent 群体如何传播奖励作弊；4) Hermes Marketplace 推出 Agent 目录；5) 一位独立开发者的一年失败复盘；6) SEO 与出海圈 2026 年终回顾；7) Anthropic 工程负责人为隐私事件道歉；8) 声湃观察 AI Agent 导流增长。",
+  "pubdate": "2027-01-02",
+  "pubdate_rfc": "Sat, 02 Jan 2027 08:00:00 +0800",
+  "guid": "daily-podcast-2027-01-02-am",
+  "bytes": 23913577,
+  "duration": 1494.569796
  }
 ]
