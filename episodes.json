@@ -1148,5 +1148,15 @@
   "guid": "daily-podcast-2027-01-02-am",
   "bytes": 23913577,
   "duration": 1494.569796
+ },
+ {
+  "file": "2027-01-02-pm.mp3",
+  "title": "周六晚场：Simon Willison 年度回顾｜Agent 爬坡优化性能｜百余 Agent 压缩 AlphaGo 算力｜闭源模型与用户主权｜Grok 5 灰产与出海合规｜体育网页近半 AI 文本",
+  "description": "2027年1月2日晚场《信任阶梯》：1) Simon Willison 2026 年度大模型回顾「工具在循环里跑的一年」；2) Theo 让 Agent 在低端安卓机上爬坡优化性能，配 Addy Osmani 热路径口诀；3) 150+ Agent、5000+ 实验把 9 路 AlphaGo Zero 训练算力压缩约十万倍；4) 闭源模型拒绝协助逆向 Claude 桌面应用与 Anthropic 年龄核验；5) Grok 5 内测扩容、灰产先行与出海合规，以及模型能力展示型创作者机会；6) 斯坦福与帝国理工研究：体育网页 AI 文本占比 41.5%–48%。",
+  "pubdate": "2027-01-02",
+  "pubdate_rfc": "Sat, 02 Jan 2027 20:00:00 +0800",
+  "guid": "daily-podcast-2027-01-02-pm",
+  "bytes": 18011158,
+  "duration": 1125.668571
  }
 ]

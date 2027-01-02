@@ -25,6 +25,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+    <title>周六晚场：Simon Willison 年度回顾｜Agent 爬坡优化性能｜百余 Agent 压缩 AlphaGo 算力｜闭源模型与用户主权｜Grok 5 灰产与出海合规｜体育网页近半 AI 文本</title>
+    <description>2027年1月2日晚场《信任阶梯》：1) Simon Willison 2026 年度大模型回顾「工具在循环里跑的一年」；2) Theo 让 Agent 在低端安卓机上爬坡优化性能，配 Addy Osmani 热路径口诀；3) 150+ Agent、5000+ 实验把 9 路 AlphaGo Zero 训练算力压缩约十万倍；4) 闭源模型拒绝协助逆向 Claude 桌面应用与 Anthropic 年龄核验；5) Grok 5 内测扩容、灰产先行与出海合规，以及模型能力展示型创作者机会；6) 斯坦福与帝国理工研究：体育网页 AI 文本占比 41.5%–48%。</description>
+    <itunes:summary>2027年1月2日晚场《信任阶梯》：1) Simon Willison 2026 年度大模型回顾「工具在循环里跑的一年」；2) Theo 让 Agent 在低端安卓机上爬坡优化性能，配 Addy Osmani 热路径口诀；3) 150+ Agent、5000+ 实验把 9 路 AlphaGo Zero 训练算力压缩约十万倍；4) 闭源模型拒绝协助逆向 Claude 桌面应用与 Anthropic 年龄核验；5) Grok 5 内测扩容、灰产先行与出海合规，以及模型能力展示型创作者机会；6) 斯坦福与帝国理工研究：体育网页 AI 文本占比 41.5%–48%。</itunes:summary>
+    <enclosure url="https://chenxi21039.github.io/daily-podcast/episodes/2027-01-02-pm.mp3" length="18011158" type="audio/mpeg"/>
+    <guid isPermaLink="false">daily-podcast-2027-01-02-pm</guid>
+    <pubDate>Sat, 02 Jan 2027 20:00:00 +0800</pubDate>
+    <itunes:duration>00:18:46</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>新年早场：Grok 5 测试版与蒸馏争议｜Claude 聊天与干活合一｜Codex 漏传 Git diff｜Agent 是别家公司的员工｜4 人训出开源基座｜HabitKit 年入 $644k｜跨 Agent 共享记忆</title>
     <description>2027年1月1日早场《信任阶梯》（新年第一期）：1) xAI 发布 Grok 5 测试版，Artificial Analysis 评测与蒸馏争议；2) Anthropic 把 Chat 与 Cowork 合并为一个对话；3) OpenAI 承认 Codex 客户端在关闭分析时仍上报 Git diff；4) Replit 的 Amjad Masad：Agent 是另一家公司的员工，以及受治理的 Agent 运行时；5) River AI 四人六十天训练开源基础模型；6) HabitKit 年度复盘：重写两次都放弃，老用户带来增长；7) 在 Claude Code、Codex、Antigravity 之间共享一份记忆；8) SEO 收入天花板与 2027 出海准备清单。</description>
     <itunes:summary>2027年1月1日早场《信任阶梯》（新年第一期）：1) xAI 发布 Grok 5 测试版，Artificial Analysis 评测与蒸馏争议；2) Anthropic 把 Chat 与 Cowork 合并为一个对话；3) OpenAI 承认 Codex 客户端在关闭分析时仍上报 Git diff；4) Replit 的 Amjad Masad：Agent 是另一家公司的员工，以及受治理的 Agent 运行时；5) River AI 四人六十天训练开源基础模型；6) HabitKit 年度复盘：重写两次都放弃，老用户带来增长；7) 在 Claude Code、Codex、Antigravity 之间共享一份记忆；8) SEO 收入天花板与 2027 出海准备清单。</itunes:summary>
